@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>AV Portal 隐私政策 · Privacy Policy</title>
+  <style>
+    :root { font: 100%/1.65 system-ui, sans-serif; color-scheme: light dark; }
+    body { max-width: 46rem; margin: auto; padding: 1.5rem clamp(1rem, 4vw, 2.5rem) 3rem; overflow-wrap: anywhere; }
+    h1, h2 { line-height: 1.3; }
+    h1 { font-size: 1.85rem; margin-bottom: .25rem; }
+    h2 { font-size: 1.25rem; margin-top: 1.8rem; }
+    dt { margin-top: 1rem; font-weight: 650; }
+    dd { margin: .2rem 0; }
+    article + article { border-top: 1px solid GrayText; margin-top: 3rem; padding-top: 1rem; }
+    nav a { display: inline-block; padding: .35rem .6rem .35rem 0; }
+    a { color: light-dark(#006894, #76ddff); text-underline-offset: .18em; }
+    body:has(h1:target) nav, main:has(#app-zh:target) #en, main:has(#app-en:target) #zh { display: none; }
+    #en:has(#app-en:target) { border: 0; margin: 0; padding: 0; }
+  </style>
+</head>
+<body>
+  <nav aria-label="导航 / Navigation"><a href="https://phoenixray2000.github.io/avportal-site/">技术支持 / Support</a> <a href="#zh" lang="zh-CN">简体中文</a> <a href="#en" lang="en">English</a></nav>
+  <main>
+    <article lang="zh-CN" id="zh">
+      <h1 id="app-zh">AV Portal 隐私政策</h1>
+      <p>更新日期 <time datetime="2026-12-12">2026 年 12 月 12 日</time></p>
+      <p>你可以直接在设备上播放影片和管理媒体库，无需注册 AV Portal 账号。观看记录由设备保存。AV Portal 不投放广告，也不跨 App 或网站追踪你。</p>
+
+      <h2>观看记录、进度与删除</h2>
+      <p>为了续播和显示最近观看，App 在自己的本地偏好设置中保存可恢复片源的标识（例如文件书签、NAS 共享及相对路径）、片名、观看时间、进度、时长、缩略图及逐片播放设置。含查询参数、片段或登录信息的播放网址仅用于本次会话。媒体库索引、封面缓存和保存的字幕存放在 App 的本地数据目录。普通 App 数据可能随你的系统备份设置备份。</p>
+      <p>在「设置 → 媒体库 → 历史与收藏」可关闭记录播放历史或生成缩略图。「清除播放历史」会清除共享列表或当前库的历史、缩略图和继续观看列表，续播进度会保留。要一并删除进度、已保存的字幕和其他逐片资料，可使用「设置 → 存储 → 清空全部逐片资料」。</p>
+
+      <h2>片源与 NAS 凭据</h2>
+      <p>App 按你授予的权限访问文件、目录和相簿。选择 iCloud 照片时，系统可能从 iCloud 获取原片。打开网络媒体网址时，提供影片、播放列表或分片的服务器会收到相应的播放请求。</p>
+      <p>添加 SMB 服务器时，服务器名称、主机、端口、用户名、域、访客选项和首选共享保存在 App 的本地偏好设置中。密码单独存放在系统钥匙串，限本设备解锁时读取，仅用于向你指定的 NAS 进行 SMB 身份验证。访客连接无需保存密码。从「片源」移除已保存的服务器会同时删除该连接的配置和钥匙串密码。</p>
+
+      <h2>在线查找作品与封面</h2>
+      <p>你可以使用本地文件名、NFO 和本地图片建库。手动查询、刷新在线匹配或选择目录补全时，App 会直接联系所选来源。为目录开启「自动补全新片资料」后，扫描新增影片时也会查询。你可以在该目录的媒体库设置中关闭它。查询用的片名或编号可能来自本地文件名、NFO 或你输入的文字。</p>
+      <dl>
+        <dt>Cinemeta（Stremio）</dt><dd>v3-cinemeta.strem.io 接收片名、可用的年份和作品类型，或 IMDb 编号和作品类型。封面及背景图从 MetaHub（images.metahub.space）按图片地址获取。</dd>
+        <dt>The Movie Database（TMDB）</dt><dd>api.themoviedb.org 接收片名、可用的年份、电影或剧集类型，或 TMDB 编号。查询单集时还会发送季号和集号。请求使用你的 TMDB API 密钥或读访问令牌。图片从 image.tmdb.org 获取。</dd>
+        <dt>Bangumi 番组计划</dt><dd>api.bgm.tv 使用你的个人访问令牌，按动画片名或条目编号查询资料和分集列表。封面服务器为 lain.bgm.tv、lain.bangumi.tv 或 lain.chii.in。</dd>
+        <dt>AniList</dt><dd>graphql.anilist.co 接收动画片名或 AniList 作品编号。</dd>
+        <dt>你配置的番号资料源</dt><dd>接收方是你在「设置 → 资料来源」填写的 HTTPS 服务。查询会发送发行番号（DVD ID）或内容 ID。下载封面时，资料源返回的图片服务器还会收到对应的图片请求。网址留空时，番号仅在本地识别。</dd>
+      </dl>
+      <p>TMDB 和 Bangumi 的密钥或令牌单独存放在本设备的钥匙串，仅用于对应服务。你可以在「设置 → 资料来源」移除接入，也可在服务方撤销个人凭据。TMDB 资料和图片最多缓存六个月，也可以提前清除。</p>
+
+      <h2>在线字幕</h2>
+      <p>「字幕 → 在线搜索」会预填去掉扩展名的文件名或片名。你可以先编辑。点「搜索」或提交输入框时，下列两家服务会同时收到请求。</p>
+      <dl>
+        <dt>The Subtitle Database</dt><dd>api.thesubtitledb.org 接收搜索词中的发行文件名或整理后的片名，以及适用的季集、所选语言和客户端名称 AVPortal。选中结果后，从该域名或 files.thesubtitledb.org 下载字幕。</dd>
+        <dt>迅雷影音</dt><dd>api-shoulei-ssl.xunlei.com 接收搜索框中的文字，语言筛选在设备上完成。选中结果后，从 subtitle.v.geilijiasu.com 下载字幕。</dd>
+      </dl>
+      <h2>在线请求与数据保留</h2>
+      <p>上述在线服务可以看到连接的 IP 地址和请求的资源。使用个人令牌时，相应服务可以将请求与该服务账号关联。The Subtitle Database 说明其保留常规请求日志和 IP 地址，用于限流和防止滥用。各服务按自己的政策保存和删除服务端数据。在 App 中清理数据会清理设备上的副本。</p>
+
+      <h2>技术支持与网页访问</h2>
+      <p>你主动发送的支持邮件会包含发件地址和你提供的内容，开发者用它们回复问题、排查故障和处理你的请求。公开支持页和隐私政策由 GitHub Pages 托管，GitHub 会出于安全目的记录并保存访客的 IP 地址。从 App 的「设置 → 关于」阅读随包提供的隐私政策时，页面在设备上打开。</p>
+
+      <h2>撤回授权与联系开发者</h2>
+      <p>你可以在系统设置中撤回照片和本地网络权限。要停止自动查询，请在相应目录的媒体库设置中关闭「自动补全新片资料」，并在「设置 → 扫描与文件任务」取消仍在进行的查询。在「设置 → 资料来源」可以移除个人凭据，也可以清空「资料源网址」并保存。你可以继续用本地文件、NFO 和本地字幕。</p>
+      <p>如需咨询隐私问题、撤回同意或申请删除数据，请发邮件至 <a href="mailto:phoenixray2000@gmail.com">phoenixray2000@gmail.com</a>。请说明涉及的功能或服务，避免在邮件里附上密码、令牌或私人影片。开发者无法远程清除你设备上的数据。如果请求涉及第三方服务的日志，开发者可以协助你联系相应服务方。</p>
+    </article>
+
+    <article lang="en" id="en">
+      <h1 id="app-en">AV Portal Privacy Policy</h1>
+      <p>Updated <time datetime="2026-12-12">December 12, 2026</time></p>
+      <p>You can play media and manage your library on your device without an AV Portal account. Viewing history stays in the app’s local storage. AV Portal does not serve ads or track you across apps or websites.</p>
+
+      <h2>Viewing history, playback progress and deletion</h2>
+      <p>To resume playback and show recent items, AV Portal keeps media references (such as file bookmarks or a NAS share and relative path), titles, viewing times, progress, duration, thumbnails and per-file playback settings in its own preferences on your device. Playback URLs containing query parameters, fragments or sign-in details are session-only. The library index, cached artwork and saved subtitles are stored in the app’s local data directories. Ordinary app data may be included in device backups according to your system settings.</p>
+      <p>Under Settings → Media Library → History and Favorites, you can turn off history recording or thumbnail capture. Clear Playback History removes the history entries, history thumbnails and Continue Watching list for the shared history or current library. Resume positions are kept. Under Settings → Storage, Clear All Per-file Data also removes resume positions, saved subtitles and other per-file settings.</p>
+
+      <h2>Media sources and NAS credentials</h2>
+      <p>The app accesses the files, folders and Photos items you authorize. The system may retrieve an original from iCloud Photos. When you open a streaming URL, the servers hosting the media, playlist or segments receive the corresponding playback requests.</p>
+      <p>When you add an SMB server, the app saves its display name, host, port, username, domain, guest setting and preferred share in its local preferences. The password is stored separately in the system Keychain. It is available only on this device while unlocked and is used only to authenticate to your chosen NAS over SMB. Guest connections do not need a stored password. Removing a saved server from Sources deletes its configuration and Keychain password.</p>
+
+      <h2>Online metadata and artwork</h2>
+      <p>You can build a library from local filenames, NFO files and images. The app contacts the provider you select for a manual lookup, a match refresh or a folder lookup. Enabling automatic lookup for a folder also sends requests when scans discover new titles. You can switch it off in that folder’s library settings. A search title or identifier can come from a filename, NFO metadata or text you enter.</p>
+      <dl>
+        <dt>Cinemeta (Stremio)</dt><dd>v3-cinemeta.strem.io receives a title, the year when available and the media type, or an IMDb ID and media type. Artwork and backgrounds are requested by image URL from MetaHub (images.metahub.space).</dd>
+        <dt>The Movie Database (TMDB)</dt><dd>api.themoviedb.org receives a title, available year and movie or TV type, or a TMDB ID. Episode requests include season and episode numbers. Requests use your TMDB API key or read access token. Images come from image.tmdb.org.</dd>
+        <dt>Bangumi</dt><dd>api.bgm.tv receives an anime title or subject ID and your personal access token to retrieve metadata and episode listings. Artwork comes from lain.bgm.tv, lain.bangumi.tv or lain.chii.in.</dd>
+        <dt>AniList</dt><dd>graphql.anilist.co receives an anime title or AniList media ID.</dd>
+        <dt>Your catalog number service</dt><dd>The recipient is the HTTPS service you enter under Settings → Metadata Sources. It receives a release number (DVD ID) or content ID. Retrieving artwork also contacts the image host returned by the service. Leaving the address blank keeps catalog number recognition local.</dd>
+      </dl>
+      <p>TMDB and Bangumi credentials are stored in this device’s Keychain and used only with their respective services. You can remove a connection in Settings → Metadata Sources or revoke the credential with the provider. TMDB metadata and artwork are cached for up to six months and can be cleared earlier.</p>
+
+      <h2>Online subtitles</h2>
+      <p>Subtitles → Online Search suggests the filename without its extension or the media title. You can edit it first. Pressing Search or submitting the text field sends requests to both services below.</p>
+      <dl>
+        <dt>The Subtitle Database</dt><dd>api.thesubtitledb.org receives the release name or a normalized title, applicable season and episode, selected language and the client name AVPortal. Selecting a result downloads the file from that domain or files.thesubtitledb.org.</dd>
+        <dt>Xunlei</dt><dd>api-shoulei-ssl.xunlei.com receives the text in the search field. Language filtering takes place on the device. Selecting a result downloads the file from subtitle.v.geilijiasu.com.</dd>
+      </dl>
+      <h2>Online requests and data retention</h2>
+      <p>Online services can see the connection’s IP address and the resource requested. A provider can associate requests made with a personal token with your account there. The Subtitle Database says it retains ordinary request logs and IP addresses for rate limiting and abuse prevention. Each provider applies its own retention and deletion policy. Clearing app data removes the copies held on your device.</p>
+
+      <h2>Support and website visits</h2>
+      <p>If you email support, the developer uses your email address and the information you send to reply, troubleshoot and handle your request. GitHub Pages hosts the public support and privacy pages. GitHub logs and stores visitors’ IP addresses for security. The copy of this policy under Settings → About opens locally on your device.</p>
+
+      <h2>Withdrawing consent and contacting the developer</h2>
+      <p>You can revoke Photos and Local Network access in system settings. To stop automatic lookups, turn them off in each folder’s library settings and cancel pending lookups under Settings → Scans and File Tasks. In Settings → Metadata Sources, you can remove personal credentials or clear the catalog service URL and save. Local files, NFO metadata and local subtitles remain available.</p>
+      <p>For privacy questions, to withdraw consent or to request deletion, email <a href="mailto:phoenixray2000@gmail.com">phoenixray2000@gmail.com</a>. Identify the feature or service involved and leave out passwords, tokens and private videos. The developer cannot erase data on your device remotely. For requests about a third party’s logs, the developer can help you contact the provider.</p>
+    </article>
+  </main>
+</body>
+</html>

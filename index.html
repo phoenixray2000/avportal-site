@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>AV Portal 技术支持 · Support</title>
+  <link rel="icon" href="avportal.png">
+  <style>
+    :root {
+      color-scheme: light dark;
+      font: 100%/1.65 system-ui, sans-serif;
+      color: light-dark(#122838, #eef6fc);
+      background: light-dark(#fafcfd, #0c151c);
+      --secondary: light-dark(#496171, #b4c8d6);
+      --border: light-dark(#d6e1e9, #30434f);
+    }
+    body {
+      max-width: 44rem;
+      margin: auto;
+      padding: 0 clamp(1.25rem, 5vw, 2.75rem) 3rem;
+      overflow-wrap: anywhere;
+    }
+    header, nav, footer { display: flex; align-items: center; gap: .7rem; }
+    header { margin: 2rem 0 3rem; }
+    header strong { font-size: 1.24rem; letter-spacing: -.025em; }
+    nav { margin-left: auto; font-size: .94rem; }
+    a { color: light-dark(#00668d, #79def9); text-underline-offset: .2em; }
+    a:hover { text-decoration-thickness: 2px; }
+    h1, h2 { line-height: 1.2; letter-spacing: -.03em; }
+    h1 { font-size: clamp(2rem, 6.8vw, 3rem); margin: 0; }
+    h2 { margin: 2.6rem 0 .85rem; font-size: 1.32rem; }
+    p { margin: .7rem 0; color: var(--secondary); }
+    .mail { font-size: 1.13rem; font-weight: 600; }
+    details { border-top: 1px solid var(--border); }
+    summary {
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 1rem 0;
+      font-weight: 600;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: "+"; font: 1.4rem/1 system-ui; color: var(--secondary); }
+    details[open] summary::after { content: "−"; }
+    details p { margin: -.25rem 1.5rem 1.1rem 0; }
+    footer { padding: 1.6rem 0; border-top: 1px solid var(--border); }
+    html:not(:has(#en:target)) #english, html:has(#en:target) #chinese { display: none; }
+    html:not(:has(#en:target)) nav [href="#zh"], html:has(#en:target) nav [href="#en"] {
+      color: inherit;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    @media (max-width: 440px) {
+      header { margin: 1.5rem 0 2rem; }
+      header strong { font-size: 1.07rem; }
+      nav { font-size: .86rem; gap: .5rem; }
+      img { width: 38px; height: 38px; }
+    }
+  </style>
+</head>
+<body>
+  <div id="zh"></div>
+  <div id="en"></div>
+  <header>
+    <img src="avportal.png" width="52" height="52" alt="">
+    <strong>AV Portal</strong>
+    <nav aria-label="语言 / Language"><a href="#zh">简体中文</a><a href="#en" lang="en">English</a></nav>
+  </header>
+  <main>
+    <article id="chinese">
+      <h1>技术支持</h1>
+      <p>AV Portal 是一款适用于 Apple Vision Pro 的个人媒体播放器，需要 visionOS 26 或更高版本。</p>
+      <h2>联系开发者</h2>
+      <a class="mail" href="mailto:phoenixray2000@gmail.com?subject=AV%20Portal%20%E6%8A%80%E6%9C%AF%E6%94%AF%E6%8C%81">phoenixray2000@gmail.com</a>
+      <p>如果播放遇到问题，请写明「设置 → 关于」里的版本和构建号、片源类型，以及出现问题前的操作。请隐去私人文件名、服务器地址、密码和令牌。</p>
+      <h2>常见问题</h2>
+      <details>
+        <summary>第一次打开，怎样播放自己的视频？</summary>
+        <p>在媒体库点「浏览片源」，选择「打开文件」或「系统相簿」。想让整个文件夹出现在媒体库里，可先点「授权文件夹」，再从目录菜单选择「添加到媒体库」。</p>
+      </details>
+      <details>
+        <summary>怎样连接家里的 NAS？</summary>
+        <p>让 Apple Vision Pro 和 NAS 接入同一局域网，确认 NAS 已启用 SMB。在「片源 → 添加服务器」选择 SMB，查找附近的服务器或输入主机地址，再填写共享名和有读取权限的账号。首次连接时请允许访问本地网络。</p>
+      </details>
+      <details>
+        <summary>画面左右并排或上下分开，怎么调整？</summary>
+        <p>播放时打开「格式」，根据片源选择左右或上下布局，再选择平面、180° 或 360° 等投影方式。要重新识别这部影片，点「恢复自动识别」。</p>
+      </details>
+      <details>
+        <summary>清除观看历史后，为什么还能续播？</summary>
+        <p>「设置 → 媒体库 → 历史与收藏」中的「清除播放历史」会保留续播位置。要一并删除进度，请打开「设置 → 存储 → 清空全部逐片资料」。这也会删除保存的字幕和单片播放设置。</p>
+      </details>
+      <footer><a href="privacy.html#zh">隐私政策</a></footer>
+    </article>
+    <article id="english" lang="en">
+      <h1>Support</h1>
+      <p>AV Portal plays your personal media on Apple Vision Pro. It requires visionOS 26 or later. The app’s interface is in Simplified Chinese.</p>
+      <h2>Contact the developer</h2>
+      <a class="mail" href="mailto:phoenixray2000@gmail.com?subject=AV%20Portal%20Support">phoenixray2000@gmail.com</a>
+      <p>For playback issues, include the version and build from Settings → About (设置 → 关于), the source type and the steps that led to the issue. Omit personal filenames, server addresses, passwords and tokens.</p>
+      <h2>Common questions</h2>
+      <details>
+        <summary>How do I play my first video?</summary>
+        <p>From the empty library, select Browse Sources (浏览片源), then Open File (打开文件) or Photos (系统相簿). To add a folder to your library, grant access with 授权文件夹 and choose 添加到媒体库 from the folder menu.</p>
+      </details>
+      <details>
+        <summary>How do I connect to a NAS at home?</summary>
+        <p>Connect Apple Vision Pro to the same local network as your NAS and enable SMB on the NAS. Open Sources → Add Server (片源 → 添加服务器), choose SMB, then discover the server or enter its address. Enter the share name and an account with read access. Allow Local Network access when prompted.</p>
+      </details>
+      <details>
+        <summary>Why do I see two images side by side or stacked?</summary>
+        <p>Open Format (格式) during playback. Choose the side-by-side or over-under layout and the projection that matches your video, such as flat, 180° or 360°. Select 恢复自动识别 to detect the format again.</p>
+      </details>
+      <details>
+        <summary>Why does playback resume after I clear my history?</summary>
+        <p>Clearing viewing history keeps your playback positions. To erase them, choose 设置 → 存储 → 清空全部逐片资料. This also removes saved subtitles and per-video settings.</p>
+      </details>
+      <footer><a href="privacy.html#en">Privacy policy</a></footer>
+    </article>
+  </main>
+</body>
+</html>
