@@ -48,8 +48,9 @@
     details[open] summary::after { content: "−"; }
     details p { margin: -.25rem 1.5rem 1.1rem 0; }
     footer { padding: 1.6rem 0; border-top: 1px solid var(--border); }
-    html:not(:has(#en:target)) #english, html:has(#en:target) #chinese { display: none; }
-    html:not(:has(#en:target)) nav [href="#zh"], html:has(#en:target) nav [href="#en"] {
+    #trakt { scroll-margin-top: 1rem; }
+    html:not(:has(#en:target, #trakt:target)) #english, html:has(#en:target, #trakt:target) #chinese { display: none; }
+    html:not(:has(#en:target, #trakt:target)) nav [href="#zh"], html:has(#en:target, #trakt:target) nav [href="#en"] {
       color: inherit;
       font-weight: 600;
       text-decoration: none;
@@ -73,7 +74,7 @@
   <main>
     <article id="chinese">
       <h1>技术支持</h1>
-      <p>AV Portal 是一款适用于 Apple Vision Pro 的个人媒体播放器，需要 visionOS 26 或更高版本。</p>
+      <p>用 AV Portal 在 Apple Vision Pro 上整理和播放本地文件、系统相簿和 NAS 中的个人影片。需要 visionOS 26 或更高版本。</p>
       <h2>联系开发者</h2>
       <a class="mail" href="mailto:phoenixray2000@gmail.com?subject=AV%20Portal%20%E6%8A%80%E6%9C%AF%E6%94%AF%E6%8C%81">phoenixray2000@gmail.com</a>
       <p>如果播放遇到问题，请写明「设置 → 关于」里的版本和构建号、片源类型，以及出现问题前的操作。请隐去私人文件名、服务器地址、密码和令牌。</p>
@@ -91,14 +92,19 @@
         <p>播放时打开「格式」，根据片源选择左右或上下布局，再选择平面、180° 或 360° 等投影方式。要重新识别这部影片，点「恢复自动识别」。</p>
       </details>
       <details>
+        <summary>怎样用 Trakt 查找影片资料和海报？</summary>
+        <p>在影片的「刮削资料」或「纠正匹配」中选择 Trakt，搜索片名并确认匹配。也可以在「目录规则 → 自动补全新片资料」选择 Trakt，让新收录的影片自动匹配。选择「关闭」即可停止自动查询。</p>
+        <p>无需登录 Trakt。资料和配图缓存在设备上，观看记录不会发送给 Trakt。可在「设置 → 关于 → 第三方许可」查看来源声明。</p>
+      </details>
+      <details>
         <summary>清除观看历史后，为什么还能续播？</summary>
-        <p>「设置 → 媒体库 → 历史与收藏」中的「清除播放历史」会保留续播位置。要一并删除进度，请打开「设置 → 存储 → 清空全部逐片资料」。这也会删除保存的字幕和单片播放设置。</p>
+        <p>「清除通用历史」和「清除本库历史」会保留播放进度。「设置 → 存储与备份 → 清空全部逐片资料」会永久删除所有媒体库的进度、收藏、已保存字幕、手动资料和逐片设置等数据。原文件和收录规则会保留。</p>
       </details>
       <footer><a href="privacy.html#zh">隐私政策</a></footer>
     </article>
     <article id="english" lang="en">
       <h1>Support</h1>
-      <p>AV Portal plays your personal media on Apple Vision Pro. It requires visionOS 26 or later. The app’s interface is in Simplified Chinese.</p>
+      <p>Use AV Portal on Apple Vision Pro to organize and play your own videos from local storage, Photos or SMB shares on a NAS. The app requires visionOS 26 or later and has a Simplified Chinese interface.</p>
       <h2>Contact the developer</h2>
       <a class="mail" href="mailto:phoenixray2000@gmail.com?subject=AV%20Portal%20Support">phoenixray2000@gmail.com</a>
       <p>For playback issues, include the version and build from Settings → About (设置 → 关于), the source type and the steps that led to the issue. Omit personal filenames, server addresses, passwords and tokens.</p>
@@ -116,11 +122,17 @@
         <p>Open Format (格式) during playback. Choose the side-by-side or over-under layout and the projection that matches your video, such as flat, 180° or 360°. Select 恢复自动识别 to detect the format again.</p>
       </details>
       <details>
+        <summary>How do I find movie and TV details and artwork with Trakt?</summary>
+        <p>Open 刮削资料 or 纠正匹配 for a title, choose Trakt, search by title and confirm the match. To match new titles automatically, choose Trakt under 目录规则 → 自动补全新片资料 for that folder. Choose 关闭 to turn automatic lookups off.</p>
+        <p>No Trakt account is needed. AV Portal caches metadata and artwork on your device and does not send your watch history to Trakt. You can find the Trakt notice in Settings → About → Third-Party Licenses (设置 → 关于 → 第三方许可).</p>
+      </details>
+      <details>
         <summary>Why does playback resume after I clear my history?</summary>
-        <p>Clearing viewing history keeps your playback positions. To erase them, choose 设置 → 存储 → 清空全部逐片资料. This also removes saved subtitles and per-video settings.</p>
+        <p>Clearing shared or library history preserves playback positions. Choosing 设置 → 存储与备份 → 清空全部逐片资料 permanently deletes progress, favorites, saved subtitles, manual edits and other per-title data across all libraries. Your original files and folder rules are preserved.</p>
       </details>
       <footer><a href="privacy.html#en">Privacy policy</a></footer>
     </article>
+    <p id="trakt" lang="en">AV Portal uses Trakt but is not endorsed or certified by Trakt</p>
   </main>
 </body>
 </html>

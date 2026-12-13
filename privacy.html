@@ -30,22 +30,32 @@
 
       <h2>观看记录、进度与删除</h2>
       <p>为了续播和显示最近观看，App 在自己的本地偏好设置中保存可恢复片源的标识（例如文件书签、NAS 共享及相对路径）、片名、观看时间、进度、时长、缩略图及逐片播放设置。含查询参数、片段或登录信息的播放网址仅用于本次会话。媒体库索引、封面缓存和保存的字幕存放在 App 的本地数据目录。普通 App 数据可能随你的系统备份设置备份。</p>
-      <p>在「设置 → 媒体库 → 历史与收藏」可关闭记录播放历史或生成缩略图。「清除播放历史」会清除共享列表或当前库的历史、缩略图和继续观看列表，续播进度会保留。要一并删除进度、已保存的字幕和其他逐片资料，可使用「设置 → 存储 → 清空全部逐片资料」。</p>
+      <p>在「设置 → 媒体库 → 所有媒体库」可关闭记录播放历史或生成缩略图。普通媒体库可使用通用或独立的历史和收藏。关闭记录后仍可续播和收藏。单次选择「无痕播放」时，本次播放不会更新观看历史、缩略图和播放进度。</p>
+      <p>隐藏媒体库会独立保存历史、收藏和播放进度，以前的通用记录保留在原列表中。「清除通用历史」或「清除本库历史」只清除当前列表的历史、缩略图和继续观看列表，续播进度会保留。要一并删除进度、已保存的字幕和其他逐片资料，可使用「设置 → 存储与备份 → 清空全部逐片资料」。</p>
+
+      <h2>隐藏媒体库和目录</h2>
+      <p>隐藏只影响 App 内的显示，不会加密原文件或更改文件访问权限。在片源中隐藏目录后，已收录的内容仍可在媒体库中看到，除非你另外设置排除规则。</p>
+      <p>你可选择系统身份验证或独立 App 密码。系统验证由设备完成。选择 App 密码时，App 在本机保存密码的加盐校验值。密保问题可选，设置后会保存问题和答案的加盐校验值，不保存密码或答案原文。请勿在问题中写入隐私信息。</p>
+      <p>如果无法通过密保问题重设密码，可在系统验证后确认删除全部隐藏媒体库。删除会移除这些库的规则、历史、收藏和进度，保留普通媒体库、原文件及目录隐藏状态。此操作不会解锁内容。</p>
+
+      <h2>手动备份与恢复</h2>
+      <p>你可以将加密备份存到所选文件夹、iCloud 云盘或 SMB 服务器。备份包含媒体库及隐藏内容的资料、观看历史和进度、收藏、设置、服务器与目录信息、手选配图、已保存字幕和导入视频。备份不包含钥匙串中的密码或令牌。文件由你选择的存储服务保管，开发者不接收备份，也无法找回备份密码。</p>
+      <p>恢复会替换本机资料，保留本机已有的导入视频。你可能需要重新登录或授权。清除 App 内的记录不会删除已导出的备份，请在保存位置单独管理或删除备份。</p>
 
       <h2>片源与 NAS 凭据</h2>
       <p>App 按你授予的权限访问文件、目录和相簿。选择 iCloud 照片时，系统可能从 iCloud 获取原片。打开网络媒体网址时，提供影片、播放列表或分片的服务器会收到相应的播放请求。</p>
       <p>添加 SMB 服务器时，服务器名称、主机、端口、用户名、域、访客选项和首选共享保存在 App 的本地偏好设置中。密码单独存放在系统钥匙串，限本设备解锁时读取，仅用于向你指定的 NAS 进行 SMB 身份验证。访客连接无需保存密码。从「片源」移除已保存的服务器会同时删除该连接的配置和钥匙串密码。</p>
 
       <h2>在线查找作品与封面</h2>
-      <p>你可以使用本地文件名、NFO 和本地图片建库。手动查询、刷新在线匹配或选择目录补全时，App 会直接联系所选来源。为目录开启「自动补全新片资料」后，扫描新增影片时也会查询。你可以在该目录的媒体库设置中关闭它。查询用的片名或编号可能来自本地文件名、NFO 或你输入的文字。</p>
+      <p>你可以使用本地文件名、NFO 和本地图片建库。手动查询、刷新在线匹配或选择目录补全时，App 会直接联系所选来源。为目录开启「自动补全新片资料」后，扫描新增影片时也会查询。你可以在该目录的「目录规则」中关闭它。查询用的片名或编号可能来自本地文件名、NFO 或你输入的文字。</p>
       <dl>
-        <dt>Cinemeta（Stremio）</dt><dd>v3-cinemeta.strem.io 接收片名、可用的年份和作品类型，或 IMDb 编号和作品类型。封面及背景图从 MetaHub（images.metahub.space）按图片地址获取。</dd>
+        <dt>Trakt</dt><dd>api.trakt.tv 按查询需要接收规范化片名、电影或剧集类型、年份、季集、语言以及 IMDb 或 Trakt 编号。请求携带应用标识和版本，无需登录 Trakt，不发送观看记录。配图从 media.trakt.tv 按图片地址下载并缓存在设备上。</dd>
         <dt>The Movie Database（TMDB）</dt><dd>api.themoviedb.org 接收片名、可用的年份、电影或剧集类型，或 TMDB 编号。查询单集时还会发送季号和集号。请求使用你的 TMDB API 密钥或读访问令牌。图片从 image.tmdb.org 获取。</dd>
         <dt>Bangumi 番组计划</dt><dd>api.bgm.tv 使用你的个人访问令牌，按动画片名或条目编号查询资料和分集列表。封面服务器为 lain.bgm.tv、lain.bangumi.tv 或 lain.chii.in。</dd>
         <dt>AniList</dt><dd>graphql.anilist.co 接收动画片名或 AniList 作品编号。</dd>
         <dt>你配置的番号资料源</dt><dd>接收方是你在「设置 → 资料来源」填写的 HTTPS 服务。查询会发送发行番号（DVD ID）或内容 ID。下载封面时，资料源返回的图片服务器还会收到对应的图片请求。网址留空时，番号仅在本地识别。</dd>
       </dl>
-      <p>TMDB 和 Bangumi 的密钥或令牌单独存放在本设备的钥匙串，仅用于对应服务。你可以在「设置 → 资料来源」移除接入，也可在服务方撤销个人凭据。TMDB 资料和图片最多缓存六个月，也可以提前清除。</p>
+      <p>TMDB 和 Bangumi 的密钥或令牌单独存放在本设备的钥匙串，仅用于对应服务。你可以在「设置 → 资料来源」移除接入，也可在服务方撤销个人凭据。TMDB 资料和图片最多缓存六个月。「设置 → 存储与备份 → 清空全部刮削资料」可清除所有库的在线匹配和对应配图，保留手动修改和来源配置。</p>
 
       <h2>在线字幕</h2>
       <p>「字幕 → 在线搜索」会预填去掉扩展名的文件名或片名。你可以先编辑。点「搜索」或提交输入框时，下列两家服务会同时收到请求。</p>
@@ -60,7 +70,7 @@
       <p>你主动发送的支持邮件会包含发件地址和你提供的内容，开发者用它们回复问题、排查故障和处理你的请求。公开支持页和隐私政策由 GitHub Pages 托管，GitHub 会出于安全目的记录并保存访客的 IP 地址。从 App 的「设置 → 关于」阅读随包提供的隐私政策时，页面在设备上打开。</p>
 
       <h2>撤回授权与联系开发者</h2>
-      <p>你可以在系统设置中撤回照片和本地网络权限。要停止自动查询，请在相应目录的媒体库设置中关闭「自动补全新片资料」，并在「设置 → 扫描与文件任务」取消仍在进行的查询。在「设置 → 资料来源」可以移除个人凭据，也可以清空「资料源网址」并保存。你可以继续用本地文件、NFO 和本地字幕。</p>
+      <p>你可以在系统设置中撤回照片和本地网络权限。要停止自动查询，请在相应目录的「目录规则」中关闭「自动补全新片资料」，并在「设置 → 任务」取消仍在进行的查询。在「设置 → 资料来源」可以移除个人凭据，也可以清空「资料源网址」并保存。你可以继续用本地文件、NFO 和本地字幕。</p>
       <p>如需咨询隐私问题、撤回同意或申请删除数据，请发邮件至 <a href="mailto:phoenixray2000@gmail.com">phoenixray2000@gmail.com</a>。请说明涉及的功能或服务，避免在邮件里附上密码、令牌或私人影片。开发者无法远程清除你设备上的数据。如果请求涉及第三方服务的日志，开发者可以协助你联系相应服务方。</p>
     </article>
 
@@ -71,22 +81,32 @@
 
       <h2>Viewing history, playback progress and deletion</h2>
       <p>To resume playback and show recent items, AV Portal keeps media references (such as file bookmarks or a NAS share and relative path), titles, viewing times, progress, duration, thumbnails and per-file playback settings in its own preferences on your device. Playback URLs containing query parameters, fragments or sign-in details are session-only. The library index, cached artwork and saved subtitles are stored in the app’s local data directories. Ordinary app data may be included in device backups according to your system settings.</p>
-      <p>Under Settings → Media Library → History and Favorites, you can turn off history recording or thumbnail capture. Clear Playback History removes the history entries, history thumbnails and Continue Watching list for the shared history or current library. Resume positions are kept. Under Settings → Storage, Clear All Per-file Data also removes resume positions, saved subtitles and other per-file settings.</p>
+      <p>Under Settings → Media Library → All Libraries, you can turn off history recording or thumbnail capture. Each ordinary library can use shared or separate history and favorites. Resume playback and favorites still work when recording is off. Private Playback leaves viewing history, thumbnails and progress unchanged for that session.</p>
+      <p>Hidden libraries keep their own history, favorites and playback progress. Existing shared entries stay in the shared list. Clear Playback History removes history, thumbnails and Continue Watching entries from the current list and keeps resume positions. Under Settings → Storage &amp; Backup, Clear All Per-file Data also removes resume positions, saved subtitles and other per-file settings.</p>
+
+      <h2>Hidden libraries and folders</h2>
+      <p>Hiding affects visibility within the app. It does not encrypt files or change file permissions. Items already in a library remain visible there when you hide their source folder unless you also exclude them from that library.</p>
+      <p>You can choose device authentication or a separate app password. The system handles device authentication. For an app password, AV Portal stores a salted hash on your device. If you set an optional security question, the app also stores the question and a salted hash of your answer. It does not save the original password or answer. Keep private information out of the question.</p>
+      <p>If you cannot reset your password using a security question, you can authenticate with the device and confirm deletion of all hidden libraries. This removes their rules, history, favorites and playback progress. Ordinary libraries, source files and folder visibility settings are preserved. This action does not unlock hidden content.</p>
+
+      <h2>Manual backup and restore</h2>
+      <p>You can save an encrypted backup to a folder you choose, iCloud Drive, or an SMB server. It includes library data, including hidden items, viewing history and progress, favorites, settings, server and folder details, selected artwork, saved subtitles, and imported videos. It excludes passwords and tokens in Keychain. Your chosen storage provider holds the file. The developer does not receive your backups and cannot recover your backup password.</p>
+      <p>Restoring replaces local app data and keeps existing imported videos. You may need to sign in again or grant access to folders. Clearing records in the app leaves exported backups intact. Manage or delete those files where you saved them.</p>
 
       <h2>Media sources and NAS credentials</h2>
       <p>The app accesses the files, folders and Photos items you authorize. The system may retrieve an original from iCloud Photos. When you open a streaming URL, the servers hosting the media, playlist or segments receive the corresponding playback requests.</p>
       <p>When you add an SMB server, the app saves its display name, host, port, username, domain, guest setting and preferred share in its local preferences. The password is stored separately in the system Keychain. It is available only on this device while unlocked and is used only to authenticate to your chosen NAS over SMB. Guest connections do not need a stored password. Removing a saved server from Sources deletes its configuration and Keychain password.</p>
 
       <h2>Online metadata and artwork</h2>
-      <p>You can build a library from local filenames, NFO files and images. The app contacts the provider you select for a manual lookup, a match refresh or a folder lookup. Enabling automatic lookup for a folder also sends requests when scans discover new titles. You can switch it off in that folder’s library settings. A search title or identifier can come from a filename, NFO metadata or text you enter.</p>
+      <p>You can build a library from local filenames, NFO files and images. The app contacts the provider you select for a manual lookup, a match refresh or a folder lookup. Enabling automatic lookup for a folder also sends requests when scans discover new titles. You can switch it off in that folder’s rules. A search title or identifier can come from a filename, NFO metadata or text you enter.</p>
       <dl>
-        <dt>Cinemeta (Stremio)</dt><dd>v3-cinemeta.strem.io receives a title, the year when available and the media type, or an IMDb ID and media type. Artwork and backgrounds are requested by image URL from MetaHub (images.metahub.space).</dd>
+        <dt>Trakt</dt><dd>Depending on the lookup, api.trakt.tv receives a normalized title, movie or show type, year, season and episode numbers, language, and IMDb or Trakt IDs. Requests identify the app and its version. No Trakt sign-in is required and watch history is not sent. Artwork is downloaded by URL from media.trakt.tv and cached on your device.</dd>
         <dt>The Movie Database (TMDB)</dt><dd>api.themoviedb.org receives a title, available year and movie or TV type, or a TMDB ID. Episode requests include season and episode numbers. Requests use your TMDB API key or read access token. Images come from image.tmdb.org.</dd>
         <dt>Bangumi</dt><dd>api.bgm.tv receives an anime title or subject ID and your personal access token to retrieve metadata and episode listings. Artwork comes from lain.bgm.tv, lain.bangumi.tv or lain.chii.in.</dd>
         <dt>AniList</dt><dd>graphql.anilist.co receives an anime title or AniList media ID.</dd>
         <dt>Your catalog number service</dt><dd>The recipient is the HTTPS service you enter under Settings → Metadata Sources. It receives a release number (DVD ID) or content ID. Retrieving artwork also contacts the image host returned by the service. Leaving the address blank keeps catalog number recognition local.</dd>
       </dl>
-      <p>TMDB and Bangumi credentials are stored in this device’s Keychain and used only with their respective services. You can remove a connection in Settings → Metadata Sources or revoke the credential with the provider. TMDB metadata and artwork are cached for up to six months and can be cleared earlier.</p>
+      <p>TMDB and Bangumi credentials are stored in this device’s Keychain and used only with their respective services. You can remove a connection in Settings → Metadata Sources or revoke the credential with the provider. TMDB metadata and artwork are cached for up to six months. Clear All Scraped Metadata under Settings → Storage &amp; Backup removes online matches and related artwork across all libraries while keeping your edits and provider settings.</p>
 
       <h2>Online subtitles</h2>
       <p>Subtitles → Online Search suggests the filename without its extension or the media title. You can edit it first. Pressing Search or submitting the text field sends requests to both services below.</p>
@@ -101,7 +121,7 @@
       <p>If you email support, the developer uses your email address and the information you send to reply, troubleshoot and handle your request. GitHub Pages hosts the public support and privacy pages. GitHub logs and stores visitors’ IP addresses for security. The copy of this policy under Settings → About opens locally on your device.</p>
 
       <h2>Withdrawing consent and contacting the developer</h2>
-      <p>You can revoke Photos and Local Network access in system settings. To stop automatic lookups, turn them off in each folder’s library settings and cancel pending lookups under Settings → Scans and File Tasks. In Settings → Metadata Sources, you can remove personal credentials or clear the catalog service URL and save. Local files, NFO metadata and local subtitles remain available.</p>
+      <p>You can revoke Photos and Local Network access in system settings. To stop automatic lookups, turn them off in each folder’s rules and cancel pending lookups under Settings → Tasks. In Settings → Metadata Sources, you can remove personal credentials or clear the catalog service URL and save. Local files, NFO metadata and local subtitles remain available.</p>
       <p>For privacy questions, to withdraw consent or to request deletion, email <a href="mailto:phoenixray2000@gmail.com">phoenixray2000@gmail.com</a>. Identify the feature or service involved and leave out passwords, tokens and private videos. The developer cannot erase data on your device remotely. For requests about a third party’s logs, the developer can help you contact the provider.</p>
     </article>
   </main>
