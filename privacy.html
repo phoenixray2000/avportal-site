@@ -25,13 +25,13 @@
   <main>
     <article lang="zh-CN" id="zh">
       <h1 id="app-zh">AV Portal 隐私政策</h1>
-      <p>更新日期 <time datetime="2026-12-12">2026 年 12 月 12 日</time></p>
-      <p>你可以直接在设备上播放影片和管理媒体库，无需注册 AV Portal 账号。观看记录由设备保存。AV Portal 不投放广告，也不跨 App 或网站追踪你。</p>
+      <p>更新日期 <time datetime="2026-12-14">2026 年 12 月 14 日</time></p>
+      <p>你可以直接在设备上播放影片和管理媒体库，无需注册 AV Portal 账号。观看记录默认保存在设备上。AV Portal 不投放广告，也不跨 App 或网站追踪你。</p>
 
       <h2>观看记录、进度与删除</h2>
-      <p>为了续播和显示最近观看，App 在自己的本地偏好设置中保存可恢复片源的标识（例如文件书签、NAS 共享及相对路径）、片名、观看时间、进度、时长、缩略图及逐片播放设置。含查询参数、片段或登录信息的播放网址仅用于本次会话。媒体库索引、封面缓存和保存的字幕存放在 App 的本地数据目录。普通 App 数据可能随你的系统备份设置备份。</p>
+      <p>为了续播和显示最近观看，App 在本机数据库中保存可恢复片源的标识（例如文件书签、NAS 共享及相对路径）、片名、观看时间、进度、时长及逐片播放设置。每个历史列表最多保留最近 30 天内的 50 条，缩略图单独缓存并随条目移除。观看排行按日保留最近 30 天的计数。每个来源保留最近 100 个项目的访问时间，用于排序。含查询参数、片段或登录信息的播放网址仅用于本次会话。媒体库索引、封面缓存和保存的字幕存放在 App 的本地数据目录。普通 App 数据可能随你的系统备份设置备份。</p>
       <p>在「设置 → 媒体库 → 所有媒体库」可关闭记录播放历史或生成缩略图。普通媒体库可使用通用或独立的历史和收藏。关闭记录后仍可续播和收藏。单次选择「无痕播放」时，本次播放不会更新观看历史、缩略图和播放进度。</p>
-      <p>隐藏媒体库会独立保存历史、收藏和播放进度，以前的通用记录保留在原列表中。「清除通用历史」或「清除本库历史」只清除当前列表的历史、缩略图和继续观看列表，续播进度会保留。要一并删除进度、已保存的字幕和其他逐片资料，可使用「设置 → 存储与备份 → 清空全部逐片资料」。</p>
+      <p>隐藏媒体库会独立保存历史、收藏和播放进度，以前的通用记录保留在原列表中。「清除通用历史」或「清除本库历史」只清除当前范围的历史、排行计数、缩略图和继续观看列表，续播进度会保留。要一并删除进度、已保存的字幕和其他逐片资料，可使用「设置 → 存储与备份 → 清空全部逐片资料」。</p>
 
       <h2>隐藏媒体库和目录</h2>
       <p>隐藏只影响 App 内的显示，不会加密原文件或更改文件访问权限。在片源中隐藏目录后，已收录的内容仍可在媒体库中看到，除非你另外设置排除规则。</p>
@@ -44,7 +44,9 @@
 
       <h2>片源与 NAS 凭据</h2>
       <p>App 按你授予的权限访问文件、目录和相簿。选择 iCloud 照片时，系统可能从 iCloud 获取原片。打开网络媒体网址时，提供影片、播放列表或分片的服务器会收到相应的播放请求。</p>
-      <p>添加 SMB 服务器时，服务器名称、主机、端口、用户名、域、访客选项和首选共享保存在 App 的本地偏好设置中。密码单独存放在系统钥匙串，限本设备解锁时读取，仅用于向你指定的 NAS 进行 SMB 身份验证。访客连接无需保存密码。从「片源」移除已保存的服务器会同时删除该连接的配置和钥匙串密码。</p>
+      <p>添加 SMB 服务器时，服务器名称、主机、端口、用户名、域、访客选项和首选共享保存在 App 的本地数据库中。添加 WebDAV 服务器时，本地数据库保存连接名称、根地址和用户名。密码单独存放在系统钥匙串，限本设备解锁时读取，仅用于向指定的服务器验证身份。WebDAV 只读取你选择的片源。使用 HTTP 时文件内容和路径未经加密，请尽量使用 HTTPS。访客连接无需保存密码。从「片源」移除已保存的服务器会同时删除该连接的配置和钥匙串密码。</p>
+      <p>连接 Jellyfin 或 Emby 时，App 将登录信息、应用版本和随机生成的连接标识发给你指定的服务器。也可用 Jellyfin 的 Quick Connect 确认登录。App 在本地保存连接地址、服务器和账户信息。使用账户登录时，密码和访问令牌只保存在本设备解锁时可读的系统钥匙串中，授权过期时可自动重新登录。Quick Connect 仅保存令牌。移除连接会删除本机的密码和令牌。使用 HTTP 时，登录信息、令牌和影片未经加密，建议使用 HTTPS。</p>
+      <p>该服务器会收到你的搜索词、影片、海报和字幕请求，也可能记录访问。收录到媒体库时，App 在本机保存服务器提供的影片资料并缓存配图，不向第三方查询这些影片。播放进度同步默认关闭。开启后，App 读取服务器续播位置，并在普通播放时向该账户报告影片、版本、播放状态和观看位置。无痕播放、隐藏媒体库或关闭历史记录时不回传进度。清除本机记录不会删除服务器记录。</p>
 
       <h2>在线查找作品与封面</h2>
       <p>你可以使用本地文件名、NFO 和本地图片建库。手动查询、刷新在线匹配或选择目录补全时，App 会直接联系所选来源。为目录开启「自动补全新片资料」后，扫描新增影片时也会查询。你可以在该目录的「目录规则」中关闭它。查询用的片名或编号可能来自本地文件名、NFO 或你输入的文字。</p>
@@ -76,13 +78,13 @@
 
     <article lang="en" id="en">
       <h1 id="app-en">AV Portal Privacy Policy</h1>
-      <p>Updated <time datetime="2026-12-12">December 12, 2026</time></p>
-      <p>You can play media and manage your library on your device without an AV Portal account. Viewing history stays in the app’s local storage. AV Portal does not serve ads or track you across apps or websites.</p>
+      <p>Updated <time datetime="2026-12-14">December 14, 2026</time></p>
+      <p>You can play media and manage your library on your device without an AV Portal account. Viewing history is stored on your device by default. AV Portal does not serve ads or track you across apps or websites.</p>
 
       <h2>Viewing history, playback progress and deletion</h2>
-      <p>To resume playback and show recent items, AV Portal keeps media references (such as file bookmarks or a NAS share and relative path), titles, viewing times, progress, duration, thumbnails and per-file playback settings in its own preferences on your device. Playback URLs containing query parameters, fragments or sign-in details are session-only. The library index, cached artwork and saved subtitles are stored in the app’s local data directories. Ordinary app data may be included in device backups according to your system settings.</p>
+      <p>To resume playback and show recent items, AV Portal keeps media references (such as file bookmarks or a NAS share and relative path), titles, viewing times, progress, duration and per-file playback settings in a local database. Each history list keeps up to 50 items from the last 30 days. Cached thumbnails are removed with those items. Daily play counts are kept for 30 days. For sorting, each source retains the last access time of up to 100 items. Playback URLs containing query parameters, fragments or sign-in details are session-only. The library index, cached artwork and saved subtitles are stored in the app’s local data directories. Ordinary app data may be included in device backups according to your system settings.</p>
       <p>Under Settings → Media Library → All Libraries, you can turn off history recording or thumbnail capture. Each ordinary library can use shared or separate history and favorites. Resume playback and favorites still work when recording is off. Private Playback leaves viewing history, thumbnails and progress unchanged for that session.</p>
-      <p>Hidden libraries keep their own history, favorites and playback progress. Existing shared entries stay in the shared list. Clear Playback History removes history, thumbnails and Continue Watching entries from the current list and keeps resume positions. Under Settings → Storage &amp; Backup, Clear All Per-file Data also removes resume positions, saved subtitles and other per-file settings.</p>
+      <p>Hidden libraries keep their own history, favorites and playback progress. Existing shared entries stay in the shared list. Clear Playback History removes history, play counts, thumbnails and Continue Watching entries from the current list and keeps resume positions. Under Settings → Storage &amp; Backup, Clear All Per-file Data also removes resume positions, saved subtitles and other per-file settings.</p>
 
       <h2>Hidden libraries and folders</h2>
       <p>Hiding affects visibility within the app. It does not encrypt files or change file permissions. Items already in a library remain visible there when you hide their source folder unless you also exclude them from that library.</p>
@@ -95,7 +97,9 @@
 
       <h2>Media sources and NAS credentials</h2>
       <p>The app accesses the files, folders and Photos items you authorize. The system may retrieve an original from iCloud Photos. When you open a streaming URL, the servers hosting the media, playlist or segments receive the corresponding playback requests.</p>
-      <p>When you add an SMB server, the app saves its display name, host, port, username, domain, guest setting and preferred share in its local preferences. The password is stored separately in the system Keychain. It is available only on this device while unlocked and is used only to authenticate to your chosen NAS over SMB. Guest connections do not need a stored password. Removing a saved server from Sources deletes its configuration and Keychain password.</p>
+      <p>When you add an SMB server, the app saves its display name, host, port, username, domain, guest setting and preferred share in its local database. For WebDAV, the database stores the connection name, root URL and username. Passwords are stored separately in the system Keychain and are available only on this device while unlocked, for authentication to the server you specify. WebDAV access is read-only. Use HTTPS when available because HTTP leaves paths and file contents unencrypted. Guest connections do not need a stored password. Removing a saved server from Sources deletes its configuration and Keychain password.</p>
+      <p>When connecting to Jellyfin or Emby, the app sends your sign-in details, app version and a random connection identifier to the server you choose. Jellyfin also supports Quick Connect. The app saves server and account details locally. It keeps your password and access token in the system Keychain, accessible only on this device while unlocked, so it can sign you in again if authorization expires. Quick Connect stores only a token. Removing the connection deletes the local credentials. Use HTTPS to protect credentials, tokens and media in transit.</p>
+      <p>Your server receives search terms and requests for media, artwork and subtitles. It may log access. When you add items to your library, the app stores metadata and caches artwork from your server locally without querying third-party services for those items. Progress sync is off by default. If you enable it, the app reads resume positions and reports the video, version, playback state and position to your account during regular playback. Private playback, hidden libraries and turning off history disable progress reports. Clearing local history does not delete server records.</p>
 
       <h2>Online metadata and artwork</h2>
       <p>You can build a library from local filenames, NFO files and images. The app contacts the provider you select for a manual lookup, a match refresh or a folder lookup. Enabling automatic lookup for a folder also sends requests when scans discover new titles. You can switch it off in that folder’s rules. A search title or identifier can come from a filename, NFO metadata or text you enter.</p>

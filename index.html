@@ -74,18 +74,27 @@
   <main>
     <article id="chinese">
       <h1>技术支持</h1>
-      <p>用 AV Portal 在 Apple Vision Pro 上整理和播放本地文件、系统相簿和 NAS 中的个人影片。需要 visionOS 26 或更高版本。</p>
+      <p>用 AV Portal 在 Apple Vision Pro 上整理和播放本地文件、系统相簿、NAS、Jellyfin 和 Emby 中的个人影片。需要 visionOS 26 或更高版本，支持简体中文和英文。</p>
       <h2>联系开发者</h2>
       <a class="mail" href="mailto:phoenixray2000@gmail.com?subject=AV%20Portal%20%E6%8A%80%E6%9C%AF%E6%94%AF%E6%8C%81">phoenixray2000@gmail.com</a>
       <p>如果播放遇到问题，请写明「设置 → 关于」里的版本和构建号、片源类型，以及出现问题前的操作。请隐去私人文件名、服务器地址、密码和令牌。</p>
       <h2>常见问题</h2>
+      <details>
+        <summary>怎样切换界面和在线资料的语言？</summary>
+        <p>在「设置」左下角打开「语言 / Language」，选择「跟随系统」「中文」或「English」。在「设置 → 资料来源」单独选择在线资料语言。更改偏好会保留已有资料。想更新某个已匹配的作品，在「纠正匹配」里选择「刷新匹配」。缺少译文时会使用来源的默认内容。</p>
+      </details>
       <details>
         <summary>第一次打开，怎样播放自己的视频？</summary>
         <p>在媒体库点「浏览片源」，选择「打开文件」或「系统相簿」。想让整个文件夹出现在媒体库里，可先点「授权文件夹」，再从目录菜单选择「添加到媒体库」。</p>
       </details>
       <details>
         <summary>怎样连接家里的 NAS？</summary>
-        <p>让 Apple Vision Pro 和 NAS 接入同一局域网，确认 NAS 已启用 SMB。打开「片源 → 添加服务器」，查找附近的服务器或输入主机地址，再填写共享名和有读取权限的账号。首次连接时请允许访问本地网络。</p>
+        <p>让 Apple Vision Pro 和 NAS 接入同一局域网，确认 NAS 已启用 SMB。打开「片源 → 添加服务器」，选择 SMB，查找附近的服务器或输入主机地址，再填写共享名和有读取权限的账号。首次连接时请允许访问本地网络。</p>
+      </details>
+      <details>
+        <summary>怎样连接 WebDAV、Jellyfin 或 Emby？</summary>
+        <p>打开「片源 → 添加服务器」，选择对应的协议。WebDAV 请填写根地址，连接后只能读取文件。Jellyfin 和 Emby 请填写服务器地址并登录。Jellyfin 也可用 Quick Connect，在已登录的客户端确认连接码。</p>
+        <p>Jellyfin 和 Emby 默认不同步进度。想在其他设备上续播，可在连接设置中开启「与服务器同步播放进度」。清除本机历史不会删除服务器上的记录。</p>
       </details>
       <details>
         <summary>画面左右并排或上下分开，怎么调整？</summary>
@@ -101,36 +110,53 @@
         <summary>清除观看历史后，为什么还能续播？</summary>
         <p>「清除通用历史」和「清除本库历史」会保留播放进度。「设置 → 存储与备份 → 清空全部逐片资料」会永久删除所有媒体库的进度、收藏、已保存字幕、手动资料和逐片设置等数据。原文件和收录规则会保留。</p>
       </details>
+      <details>
+        <summary>怎样获取 FFmpeg 源码和重链接材料？</summary>
+        <p><a href="sources/2ba1d79f571b9652492c11ffee1e9dbb84f1f3bdceaad1798d993d4fdf6486d5/FFmpeg-source.tar.gz">下载 FFmpeg 9.0.2 源码包（35 MiB）</a>，内含依赖源码、补丁、许可和构建说明。需要与你的版本匹配的源码或重链接材料，请将「设置 → 关于」中的版本和构建号发送至 <a href="mailto:phoenixray2000@gmail.com?subject=AV%20Portal%20LGPL">phoenixray2000@gmail.com</a>，我们会免费提供。</p>
+      </details>
       <footer><a href="privacy.html#zh">隐私政策</a></footer>
     </article>
     <article id="english" lang="en">
       <h1>Support</h1>
-      <p>Use AV Portal on Apple Vision Pro to organize and play your own videos from local storage, Photos or SMB shares on a NAS. The app requires visionOS 26 or later and has a Simplified Chinese interface.</p>
+      <p>Use AV Portal on Apple Vision Pro to organize and play your own videos from local storage, Photos, a NAS, Jellyfin or Emby. The app requires visionOS 26 or later and supports English and Simplified Chinese.</p>
       <h2>Contact the developer</h2>
       <a class="mail" href="mailto:phoenixray2000@gmail.com?subject=AV%20Portal%20Support">phoenixray2000@gmail.com</a>
-      <p>For playback issues, include the version and build from Settings → About (设置 → 关于), the source type and the steps that led to the issue. Omit personal filenames, server addresses, passwords and tokens.</p>
+      <p>For playback issues, include the version and build from Settings → About, the source type and the steps that led to the issue. Omit personal filenames, server addresses, passwords and tokens.</p>
       <h2>Common questions</h2>
       <details>
+        <summary>How do I change the language?</summary>
+        <p>In Settings (设置), open 语言 / Language at the bottom left. Choose System Default, 中文, or English. Choose a separate metadata language in Settings → Metadata Sources. Existing titles stay as saved. To update a matched title, choose Fix Match → Refresh Match. Missing translations use the source’s default text.</p>
+      </details>
+      <details>
         <summary>How do I play my first video?</summary>
-        <p>From the empty library, select Browse Sources (浏览片源), then Open File (打开文件) or Photos (系统相簿). To add a folder to your library, grant access with 授权文件夹 and choose 添加到媒体库 from the folder menu.</p>
+        <p>From the empty library, select Browse Sources, then Open File or Photo Library. To add a folder to your library, grant access with Allow Folder Access and choose Add to Library from the folder menu.</p>
       </details>
       <details>
         <summary>How do I connect to a NAS at home?</summary>
-        <p>Connect Apple Vision Pro to the same local network as your NAS and enable SMB on the NAS. Open Sources → Add Server (片源 → 添加服务器), then discover the server or enter its address. Enter the share name and an account with read access. Allow Local Network access when prompted.</p>
+        <p>Connect Apple Vision Pro to the same local network as your NAS and enable SMB on the NAS. Open Sources → Add Server, choose SMB, then discover the server or enter its address. Enter the share name and an account with read access. Allow Local Network access when prompted.</p>
+      </details>
+      <details>
+        <summary>How do I connect to WebDAV, Jellyfin or Emby?</summary>
+        <p>Open Sources → Add Server and choose the protocol. For WebDAV, enter the root URL. Access is read-only. For Jellyfin or Emby, enter the server address and sign in. With Jellyfin Quick Connect, confirm the code in a client where you’re already signed in.</p>
+        <p>Progress sync is off by default for Jellyfin and Emby. To resume on other devices, turn on Sync playback progress with server in the connection settings. Clearing local history leaves server records intact.</p>
       </details>
       <details>
         <summary>Why do I see two images side by side or stacked?</summary>
-        <p>Open Format (格式) during playback. Choose the side-by-side or over-under layout and the projection that matches your video, such as flat, 180° or 360°. Select 恢复自动识别 to detect the format again.</p>
+        <p>Open Format during playback. Choose the side-by-side or over-under layout and the projection that matches your video, such as flat, 180° or 360°. Select Reset to Auto to detect the format again.</p>
       </details>
       <details>
         <summary>How do I find movie and TV details and artwork with Trakt?</summary>
-        <p>Open 刮削资料 or 纠正匹配 for a title, choose Trakt, search by title and confirm the match. To match new titles automatically, choose Trakt under 目录规则 → 自动补全新片资料 for that folder. Choose 关闭 to turn automatic lookups off.</p>
+        <p>Open Find Metadata or Fix Match for a title, choose Trakt, search by title and confirm the match. To match new titles automatically, choose Trakt under Folder Rules → Fetch Metadata for New Videos for that folder. Choose Off to turn automatic lookups off.</p>
         <p>No Trakt account is needed. AV Portal caches metadata and artwork on your device and does not send your watch history to Trakt.</p>
         <p id="trakt">AV Portal uses Trakt but is not endorsed or certified by Trakt</p>
       </details>
       <details>
         <summary>Why does playback resume after I clear my history?</summary>
-        <p>Clearing shared or library history preserves playback positions. Choosing 设置 → 存储与备份 → 清空全部逐片资料 permanently deletes progress, favorites, saved subtitles, manual edits and other per-title data across all libraries. Your original files and folder rules are preserved.</p>
+        <p>Clearing shared or library history preserves playback positions. Choosing Settings → Storage &amp; Backup → Clear All Video Data permanently deletes progress, favorites, saved subtitles, manual edits and other per-title data across all libraries. Your original files and folder rules are preserved.</p>
+      </details>
+      <details>
+        <summary>How do I get the FFmpeg source and relinking materials?</summary>
+        <p><a href="sources/2ba1d79f571b9652492c11ffee1e9dbb84f1f3bdceaad1798d993d4fdf6486d5/FFmpeg-source.tar.gz">Download the FFmpeg 9.0.2 source archive (35 MiB)</a> for dependency sources, patches, licenses and build instructions. For source or relinking materials matching your build, email the version and build number from Settings → About to <a href="mailto:phoenixray2000@gmail.com?subject=AV%20Portal%20LGPL">phoenixray2000@gmail.com</a>. We’ll provide them free of charge.</p>
       </details>
       <footer><a href="privacy.html#en">Privacy policy</a></footer>
     </article>
