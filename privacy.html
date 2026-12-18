@@ -38,6 +38,10 @@
       <p>你可选择系统身份验证或独立 App 密码。系统验证由设备完成。选择 App 密码时，App 在本机保存密码的加盐校验值。密保问题可选，设置后会保存问题和答案的加盐校验值，不保存密码或答案原文。请勿在问题中写入隐私信息。</p>
       <p>如果无法通过密保问题重设密码，可在系统验证后确认删除全部隐藏媒体库。删除会移除这些库的规则、历史、收藏和进度，保留普通媒体库、原文件及目录隐藏状态。此操作不会解锁内容。</p>
 
+      <h2>iCloud 同步</h2>
+      <p>同步默认关闭。开启后，AV Portal 使用你的 iCloud 私有数据库同步媒体库、个人记录、片源关联及隐私资料，包括隐藏规则、密保问题和加盐校验值。系统生物识别信息、已解锁状态、片源密码、令牌和文件授权保留在本机。新设备需要独立验证身份和授权片源。</p>
+      <p>同步导入目录会上传其中的原文件，包括视频、图片、字幕和其他文件。影片资料附件选项只控制 App 另存的配图和字幕。网络片源、相簿和外部目录的原件不在同步范围内。同步使用你的 iCloud 空间，删除会传到其他同步设备。关闭同步会保留现有副本。需要保留历史版本时，请单独创建手动备份。</p>
+
       <h2>手动备份与恢复</h2>
       <p>你可以将加密备份存到所选文件夹、iCloud 云盘或 SMB 服务器。备份包含媒体库及隐藏内容的资料、观看历史和进度、收藏、设置、服务器与目录信息、手选配图、已保存字幕和导入视频。备份不包含钥匙串中的密码或令牌。文件由你选择的存储服务保管，开发者不接收备份，也无法找回备份密码。</p>
       <p>恢复会替换本机资料，保留本机已有的导入视频。你可能需要重新登录或授权。清除 App 内的记录不会删除已导出的备份，请在保存位置单独管理或删除备份。</p>
@@ -88,6 +92,10 @@
       <p>Hiding affects visibility within the app. It does not encrypt files or change file permissions. Items already in a library remain visible there when you hide their source folder unless you also exclude them from that library.</p>
       <p>You can choose device authentication or a separate app password. The system handles device authentication. For an app password, AV Portal stores a salted hash on your device. If you set an optional security question, the app also stores the question and a salted hash of your answer. It does not save the original password or answer. Keep private information out of the question.</p>
       <p>If you cannot reset your password using a security question, you can authenticate with the device and confirm deletion of all hidden libraries. This removes their rules, history, favorites and playback progress. Ordinary libraries, source files and folder visibility settings are preserved. This action does not unlock hidden content.</p>
+
+      <h2>iCloud Sync</h2>
+      <p>Sync is off by default. If you enable it, AV Portal uses your private iCloud database for libraries, personal activity, source references and private data, including hiding rules, security questions and salted verifiers. Device authentication, unlock state, source passwords, tokens and file permissions stay on your device. New devices require their own authentication and source authorization.</p>
+      <p>Syncing the imported folder uploads its original files, including videos, images and subtitles. Media attachments control separate copies of artwork and subtitles saved by the app. Originals on network sources, in Photos or in external folders are excluded. Sync uses your iCloud storage. Deletions propagate to other synced devices. Turning sync off keeps existing copies. Make a manual backup to keep an earlier version.</p>
 
       <h2>Manual backup and restore</h2>
       <p>You can save an encrypted backup to a folder you choose, iCloud Drive, or an SMB server. It includes library data, including hidden items, viewing history and progress, favorites, settings, server and folder details, selected artwork, saved subtitles, and imported videos. It excludes passwords and tokens in Keychain. Your chosen storage provider holds the file. The developer does not receive your backups and cannot recover your backup password.</p>
