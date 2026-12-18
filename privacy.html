@@ -25,13 +25,13 @@
   <main>
     <article lang="zh-CN" id="zh">
       <h1 id="app-zh">AV Portal 隐私政策</h1>
-      <p>更新日期 <time datetime="2026-12-14">2026 年 12 月 14 日</time></p>
+      <p>更新日期 <time datetime="2026-12-18">2026 年 12 月 18 日</time></p>
       <p>你可以直接在设备上播放影片和管理媒体库，无需注册 AV Portal 账号。观看记录默认保存在设备上。AV Portal 不投放广告，也不跨 App 或网站追踪你。</p>
 
       <h2>观看记录、进度与删除</h2>
       <p>为了续播和显示最近观看，App 在本机数据库中保存可恢复片源的标识（例如文件书签、NAS 共享及相对路径）、片名、观看时间、进度、时长及逐片播放设置。每个历史列表最多保留最近 30 天内的 50 条，缩略图单独缓存并随条目移除。观看排行按日保留最近 30 天的计数。每个来源保留最近 100 个项目的访问时间，用于排序。含查询参数、片段或登录信息的播放网址仅用于本次会话。媒体库索引、封面缓存和保存的字幕存放在 App 的本地数据目录。普通 App 数据可能随你的系统备份设置备份。</p>
       <p>在「设置 → 媒体库 → 所有媒体库」可关闭记录播放历史或生成缩略图。普通媒体库可使用通用或独立的历史和收藏。关闭记录后仍可续播和收藏。单次选择「无痕播放」时，本次播放不会更新观看历史、缩略图和播放进度。</p>
-      <p>隐藏媒体库会独立保存历史、收藏和播放进度，以前的通用记录保留在原列表中。「清除通用历史」或「清除本库历史」只清除当前范围的历史、排行计数、缩略图和继续观看列表，续播进度会保留。要一并删除进度、已保存的字幕和其他逐片资料，可使用「设置 → 存储与备份 → 清空全部逐片资料」。</p>
+      <p>隐藏媒体库会独立保存历史、收藏和播放进度，以前的通用记录保留在原列表中。「清除通用历史」或「清除本库历史」只清除当前范围的历史、排行计数、缩略图和继续观看列表，续播进度会保留。要一并删除进度、已保存的字幕和其他逐片资料，可使用「设置 → 存储与同步 → 清空全部逐片资料」。</p>
 
       <h2>隐藏媒体库和目录</h2>
       <p>隐藏只影响 App 内的显示，不会加密原文件或更改文件访问权限。在片源中隐藏目录后，已收录的内容仍可在媒体库中看到，除非你另外设置排除规则。</p>
@@ -46,24 +46,22 @@
       <p>App 按你授予的权限访问文件、目录和相簿。选择 iCloud 照片时，系统可能从 iCloud 获取原片。打开网络媒体网址时，提供影片、播放列表或分片的服务器会收到相应的播放请求。</p>
       <p>添加 SMB 服务器时，服务器名称、主机、端口、用户名、域、访客选项和首选共享保存在 App 的本地数据库中。添加 WebDAV 服务器时，本地数据库保存连接名称、根地址和用户名。密码单独存放在系统钥匙串，限本设备解锁时读取，仅用于向指定的服务器验证身份。WebDAV 只读取你选择的片源。使用 HTTP 时文件内容和路径未经加密，请尽量使用 HTTPS。访客连接无需保存密码。从「片源」移除已保存的服务器会同时删除该连接的配置和钥匙串密码。</p>
       <p>连接 Jellyfin 或 Emby 时，App 将登录信息、应用版本和随机生成的连接标识发给你指定的服务器。也可用 Jellyfin 的 Quick Connect 确认登录。App 在本地保存连接地址、服务器和账户信息。使用账户登录时，密码和访问令牌只保存在本设备解锁时可读的系统钥匙串中，授权过期时可自动重新登录。Quick Connect 仅保存令牌。移除连接会删除本机的密码和令牌。使用 HTTP 时，登录信息、令牌和影片未经加密，建议使用 HTTPS。</p>
-      <p>该服务器会收到你的搜索词、影片、海报和字幕请求，也可能记录访问。收录到媒体库时，App 在本机保存服务器提供的影片资料并缓存配图，不向第三方查询这些影片。播放进度同步默认关闭。开启后，App 读取服务器续播位置，并在普通播放时向该账户报告影片、版本、播放状态和观看位置。无痕播放、隐藏媒体库或关闭历史记录时不回传进度。清除本机记录不会删除服务器记录。</p>
+      <p>该服务器会收到你的搜索词、影片、海报和字幕请求，也可能记录访问。收录后，App 在本机保存服务器提供的影片资料和配图。允许视频预览时，App 可读取部分原片生成缺少的预览图。只有你选择在线补全或匹配时，App 才会向所选资料来源查询。播放进度同步默认关闭。开启后，App 读取服务器续播位置，并在普通播放时向该账户报告影片、版本、播放状态和观看位置。无痕播放、隐藏媒体库或关闭历史记录时不回传进度。清除本机记录不会删除服务器记录。</p>
 
       <h2>在线查找作品与封面</h2>
-      <p>你可以使用本地文件名、NFO 和本地图片建库。手动查询、刷新在线匹配或选择目录补全时，App 会直接联系所选来源。为目录开启「自动补全新片资料」后，扫描新增影片时也会查询。你可以在该目录的「目录规则」中关闭它。查询用的片名或编号可能来自本地文件名、NFO 或你输入的文字。</p>
+      <p>你可以使用本地文件名、NFO 和本地图片建库。手动查询、刷新在线匹配或选择目录补全时，App 会直接联系所选来源。为目录开启「自动补全新片资料」后，扫描新增影片时也会查询。你可以在该目录的「目录规则」中关闭它。查询用的片名或编号可能来自文件名、NFO、媒体服务器资料或你输入的文字。</p>
       <dl>
-        <dt>Trakt</dt><dd>api.trakt.tv 按查询需要接收规范化片名、电影或剧集类型、年份、季集、语言以及 IMDb 或 Trakt 编号。请求携带应用标识和版本，无需登录 Trakt，不发送观看记录。配图从 media.trakt.tv 按图片地址下载并缓存在设备上。</dd>
-        <dt>The Movie Database（TMDB）</dt><dd>api.themoviedb.org 接收片名、可用的年份、电影或剧集类型，或 TMDB 编号。查询单集时还会发送季号和集号。请求使用你的 TMDB API 密钥或读访问令牌。图片从 image.tmdb.org 获取。</dd>
+        <dt>Trakt</dt><dd>api.trakt.tv 按查询需要接收规范化片名、电影或剧集类型、年份、季集、语言以及 IMDb 或 Trakt 编号。请求携带应用标识和版本，无需登录 Trakt，不发送观看记录。配图从 media.trakt.tv 按图片地址下载并缓存在设备上。<br><span lang="en">AV Portal uses Trakt but is not endorsed or certified by Trakt</span></dd>
         <dt>Bangumi 番组计划</dt><dd>api.bgm.tv 使用你的个人访问令牌，按动画片名或条目编号查询资料和分集列表。封面服务器为 lain.bgm.tv、lain.bangumi.tv 或 lain.chii.in。</dd>
         <dt>AniList</dt><dd>graphql.anilist.co 接收动画片名或 AniList 作品编号。</dd>
         <dt>你配置的番号资料源</dt><dd>接收方是你在「设置 → 资料来源」填写的 HTTPS 服务。查询会发送发行番号（DVD ID）或内容 ID。下载封面时，资料源返回的图片服务器还会收到对应的图片请求。网址留空时，番号仅在本地识别。</dd>
       </dl>
-      <p>TMDB 和 Bangumi 的密钥或令牌单独存放在本设备的钥匙串，仅用于对应服务。你可以在「设置 → 资料来源」移除接入，也可在服务方撤销个人凭据。TMDB 资料和图片最多缓存六个月。「设置 → 存储与备份 → 清空全部刮削资料」可清除所有库的在线匹配和对应配图，保留手动修改和来源配置。</p>
+      <p>Bangumi 个人访问令牌保存在本设备的钥匙串中，仅用于 Bangumi。你可以在「设置 → 资料来源」移除接入，也可在服务方撤销个人凭据。「设置 → 存储与同步 → 清空全部刮削资料」可清除所有库的在线匹配和对应配图，保留手动修改和来源配置。</p>
 
       <h2>在线字幕</h2>
-      <p>「字幕 → 在线搜索」会预填去掉扩展名的文件名或片名。你可以先编辑。点「搜索」或提交输入框时，下列两家服务会同时收到请求。</p>
+      <p>「字幕 → 在线搜索」会预填去掉扩展名的文件名或片名。你可以先编辑。点「搜索」或提交输入框时，App 会向 The Subtitle Database 发送查询。</p>
       <dl>
         <dt>The Subtitle Database</dt><dd>api.thesubtitledb.org 接收搜索词中的发行文件名或整理后的片名，以及适用的季集、所选语言和客户端名称 AVPortal。选中结果后，从该域名或 files.thesubtitledb.org 下载字幕。</dd>
-        <dt>迅雷影音</dt><dd>api-shoulei-ssl.xunlei.com 接收搜索框中的文字，语言筛选在设备上完成。选中结果后，从 subtitle.v.geilijiasu.com 下载字幕。</dd>
       </dl>
       <h2>在线请求与数据保留</h2>
       <p>上述在线服务可以看到连接的 IP 地址和请求的资源。使用个人令牌时，相应服务可以将请求与该服务账号关联。The Subtitle Database 说明其保留常规请求日志和 IP 地址，用于限流和防止滥用。各服务按自己的政策保存和删除服务端数据。在 App 中清理数据会清理设备上的副本。</p>
@@ -78,13 +76,13 @@
 
     <article lang="en" id="en">
       <h1 id="app-en">AV Portal Privacy Policy</h1>
-      <p>Updated <time datetime="2026-12-14">December 14, 2026</time></p>
+      <p>Updated <time datetime="2026-12-18">December 18, 2026</time></p>
       <p>You can play media and manage your library on your device without an AV Portal account. Viewing history is stored on your device by default. AV Portal does not serve ads or track you across apps or websites.</p>
 
       <h2>Viewing history, playback progress and deletion</h2>
       <p>To resume playback and show recent items, AV Portal keeps media references (such as file bookmarks or a NAS share and relative path), titles, viewing times, progress, duration and per-file playback settings in a local database. Each history list keeps up to 50 items from the last 30 days. Cached thumbnails are removed with those items. Daily play counts are kept for 30 days. For sorting, each source retains the last access time of up to 100 items. Playback URLs containing query parameters, fragments or sign-in details are session-only. The library index, cached artwork and saved subtitles are stored in the app’s local data directories. Ordinary app data may be included in device backups according to your system settings.</p>
       <p>Under Settings → Media Library → All Libraries, you can turn off history recording or thumbnail capture. Each ordinary library can use shared or separate history and favorites. Resume playback and favorites still work when recording is off. Private Playback leaves viewing history, thumbnails and progress unchanged for that session.</p>
-      <p>Hidden libraries keep their own history, favorites and playback progress. Existing shared entries stay in the shared list. Clear Playback History removes history, play counts, thumbnails and Continue Watching entries from the current list and keeps resume positions. Under Settings → Storage &amp; Backup, Clear All Per-file Data also removes resume positions, saved subtitles and other per-file settings.</p>
+      <p>Hidden libraries keep their own history, favorites and playback progress. Existing shared entries stay in the shared list. Clear Playback History removes history, play counts, thumbnails and Continue Watching entries from the current list and keeps resume positions. Under Settings → Storage &amp; Sync, Clear All Per-file Data also removes resume positions, saved subtitles and other per-file settings.</p>
 
       <h2>Hidden libraries and folders</h2>
       <p>Hiding affects visibility within the app. It does not encrypt files or change file permissions. Items already in a library remain visible there when you hide their source folder unless you also exclude them from that library.</p>
@@ -99,24 +97,22 @@
       <p>The app accesses the files, folders and Photos items you authorize. The system may retrieve an original from iCloud Photos. When you open a streaming URL, the servers hosting the media, playlist or segments receive the corresponding playback requests.</p>
       <p>When you add an SMB server, the app saves its display name, host, port, username, domain, guest setting and preferred share in its local database. For WebDAV, the database stores the connection name, root URL and username. Passwords are stored separately in the system Keychain and are available only on this device while unlocked, for authentication to the server you specify. WebDAV access is read-only. Use HTTPS when available because HTTP leaves paths and file contents unencrypted. Guest connections do not need a stored password. Removing a saved server from Sources deletes its configuration and Keychain password.</p>
       <p>When connecting to Jellyfin or Emby, the app sends your sign-in details, app version and a random connection identifier to the server you choose. Jellyfin also supports Quick Connect. The app saves server and account details locally. It keeps your password and access token in the system Keychain, accessible only on this device while unlocked, so it can sign you in again if authorization expires. Quick Connect stores only a token. Removing the connection deletes the local credentials. Use HTTPS to protect credentials, tokens and media in transit.</p>
-      <p>Your server receives search terms and requests for media, artwork and subtitles. It may log access. When you add items to your library, the app stores metadata and caches artwork from your server locally without querying third-party services for those items. Progress sync is off by default. If you enable it, the app reads resume positions and reports the video, version, playback state and position to your account during regular playback. Private playback, hidden libraries and turning off history disable progress reports. Clearing local history does not delete server records.</p>
+      <p>Your server receives search terms and requests for media, artwork and subtitles. It may log access. The app saves server metadata and artwork locally. When video previews are enabled, it may read parts of the original video to generate missing previews. It contacts an online metadata provider only when you choose to look up or match titles with that provider. Progress sync is off by default. If you enable it, the app reads resume positions and reports the video, version, playback state and position to your account during regular playback. Private playback, hidden libraries and turning off history disable progress reports. Clearing local history does not delete server records.</p>
 
       <h2>Online metadata and artwork</h2>
-      <p>You can build a library from local filenames, NFO files and images. The app contacts the provider you select for a manual lookup, a match refresh or a folder lookup. Enabling automatic lookup for a folder also sends requests when scans discover new titles. You can switch it off in that folder’s rules. A search title or identifier can come from a filename, NFO metadata or text you enter.</p>
+      <p>You can build a library from local filenames, NFO files and images. The app contacts the provider you select for a manual lookup, a match refresh or a folder lookup. Enabling automatic lookup for a folder also sends requests when scans discover new titles. You can switch it off in that folder’s rules. A search title or identifier can come from a filename, NFO metadata, media server metadata or text you enter.</p>
       <dl>
-        <dt>Trakt</dt><dd>Depending on the lookup, api.trakt.tv receives a normalized title, movie or show type, year, season and episode numbers, language, and IMDb or Trakt IDs. Requests identify the app and its version. No Trakt sign-in is required and watch history is not sent. Artwork is downloaded by URL from media.trakt.tv and cached on your device.</dd>
-        <dt>The Movie Database (TMDB)</dt><dd>api.themoviedb.org receives a title, available year and movie or TV type, or a TMDB ID. Episode requests include season and episode numbers. Requests use your TMDB API key or read access token. Images come from image.tmdb.org.</dd>
+        <dt>Trakt</dt><dd>Depending on the lookup, api.trakt.tv receives a normalized title, movie or show type, year, season and episode numbers, language, and IMDb or Trakt IDs. Requests identify the app and its version. No Trakt sign-in is required and watch history is not sent. Artwork is downloaded by URL from media.trakt.tv and cached on your device.<br><span lang="en">AV Portal uses Trakt but is not endorsed or certified by Trakt</span></dd>
         <dt>Bangumi</dt><dd>api.bgm.tv receives an anime title or subject ID and your personal access token to retrieve metadata and episode listings. Artwork comes from lain.bgm.tv, lain.bangumi.tv or lain.chii.in.</dd>
         <dt>AniList</dt><dd>graphql.anilist.co receives an anime title or AniList media ID.</dd>
         <dt>Your catalog number service</dt><dd>The recipient is the HTTPS service you enter under Settings → Metadata Sources. It receives a release number (DVD ID) or content ID. Retrieving artwork also contacts the image host returned by the service. Leaving the address blank keeps catalog number recognition local.</dd>
       </dl>
-      <p>TMDB and Bangumi credentials are stored in this device’s Keychain and used only with their respective services. You can remove a connection in Settings → Metadata Sources or revoke the credential with the provider. TMDB metadata and artwork are cached for up to six months. Clear All Scraped Metadata under Settings → Storage &amp; Backup removes online matches and related artwork across all libraries while keeping your edits and provider settings.</p>
+      <p>Your Bangumi access token is stored in this device’s Keychain and used only for Bangumi. You can remove a connection in Settings → Metadata Sources or revoke the credential with the provider. Clear All Scraped Metadata under Settings → Storage &amp; Sync removes online matches and related artwork across all libraries while keeping your edits and provider settings.</p>
 
       <h2>Online subtitles</h2>
-      <p>Subtitles → Online Search suggests the filename without its extension or the media title. You can edit it first. Pressing Search or submitting the text field sends requests to both services below.</p>
+      <p>Subtitles → Online Search suggests the filename without its extension or the media title. You can edit it first. Pressing Search or submitting the text field sends a request to The Subtitle Database.</p>
       <dl>
         <dt>The Subtitle Database</dt><dd>api.thesubtitledb.org receives the release name or a normalized title, applicable season and episode, selected language and the client name AVPortal. Selecting a result downloads the file from that domain or files.thesubtitledb.org.</dd>
-        <dt>Xunlei</dt><dd>api-shoulei-ssl.xunlei.com receives the text in the search field. Language filtering takes place on the device. Selecting a result downloads the file from subtitle.v.geilijiasu.com.</dd>
       </dl>
       <h2>Online requests and data retention</h2>
       <p>Online services can see the connection’s IP address and the resource requested. A provider can associate requests made with a personal token with your account there. The Subtitle Database says it retains ordinary request logs and IP addresses for rate limiting and abuse prevention. Each provider applies its own retention and deletion policy. Clearing app data removes the copies held on your device.</p>
