@@ -97,6 +97,11 @@
         <p>Jellyfin 和 Emby 默认不同步进度。想在其他设备上续播，可在连接设置中开启「与服务器同步播放进度」。清除本机历史不会删除服务器上的记录。</p>
       </details>
       <details>
+        <summary>怎样播放 DLNA 服务器上的视频？</summary>
+        <p>在 NAS 或电脑上开启 DLNA 媒体共享，让 Vision Pro 接入同一局域网。打开「片源 → 添加服务器 → DLNA」，允许访问本地网络，选择服务器后就能浏览目录和播放视频。找不到设备时，请检查共享设置、本地网络权限和路由器的设备隔离设置，然后点「重新扫描」。</p>
+        <p>AV Portal 只记住服务器名称和设备标识。退出播放会回到当前目录，重新连接时从根目录打开。DLNA 视频需要服务器支持按字节范围读取，不能加入媒体库或收藏，也不会留下观看历史和进度。</p>
+      </details>
+      <details>
         <summary>画面左右并排或上下分开，怎么调整？</summary>
         <p>播放时打开「格式」，根据片源选择左右或上下布局，再选择平面、180° 或 360° 等投影方式。要重新识别这部影片，点「恢复自动识别」。</p>
       </details>
@@ -139,6 +144,11 @@
         <summary>How do I connect to WebDAV, Jellyfin or Emby?</summary>
         <p>Open Sources → Add Server and choose the protocol. For WebDAV, enter the root URL. Access is read-only. For Jellyfin or Emby, enter the server address and sign in. With Jellyfin Quick Connect, confirm the code in a client where you’re already signed in.</p>
         <p>Progress sync is off by default for Jellyfin and Emby. To resume on other devices, turn on Sync playback progress with server in the connection settings. Clearing local history leaves server records intact.</p>
+      </details>
+      <details>
+        <summary>How do I play videos from a DLNA server?</summary>
+        <p>Enable DLNA media sharing on a NAS or computer and connect Vision Pro to the same local network. Choose Sources → Add Server → DLNA, allow Local Network access, then select a server to browse and play videos. If it’s missing, check media sharing, Local Network access, and device isolation on your router, then choose Rescan.</p>
+        <p>AV Portal remembers only the server name and device identifier. Closing the player returns you to the current folder. Reconnecting opens the root folder. The server must support byte-range requests for video playback. DLNA videos stay out of the library and favorites. The app saves no watch history or playback progress for them.</p>
       </details>
       <details>
         <summary>Why do I see two images side by side or stacked?</summary>
