@@ -74,22 +74,59 @@
   <main>
     <article id="chinese">
       <h1>技术支持</h1>
-      <p>用 AV Portal 在 Apple Vision Pro 上整理和播放本地文件、系统相簿、NAS、Jellyfin 和 Emby 中的个人影片。需要 visionOS 26 或更高版本，支持简体中文和英文。</p>
-      <h2>联系开发者</h2>
-      <a class="mail" href="mailto:phoenixray2000@gmail.com?subject=AV%20Portal%20%E6%8A%80%E6%9C%AF%E6%94%AF%E6%8C%81">phoenixray2000@gmail.com</a>
-      <p>如果播放遇到问题，请写明「设置 → 关于」里的版本和构建号、片源类型，以及出现问题前的操作。请隐去私人文件名、服务器地址、密码和令牌。</p>
+      <p>用 AV Portal 在 Apple Vision Pro 上整理和播放本地文件、系统相簿、NAS、Jellyfin、Emby 和飞牛影视中的个人影片。需要 visionOS 26 或更高版本，支持简体中文和英文。</p>
+      <h2>购买前确认兼容性</h2>
+      <p>请自备有权使用的影片和照片。一次购买即可使用全部功能，无广告、无订阅。</p>
+      <details>
+        <summary>我的视频和光盘镜像能播放吗？</summary>
+        <p>支持 MP4、MKV、M2TS、空间视频、左右与上下 3D、180°、360° 和鱼眼视频。相同扩展名可能使用不同编码。杜比视界限兼容的 2D 片源，透视播放需要带兼容透明遮罩的鱼眼视频。</p>
+        <p>可从本地或 SMB 打开未加密的蓝光、4K 蓝光、3D 蓝光和 DVD-Video ISO，选择标题和章节。请勿使用加密镜像。</p>
+        <p>支持打开本地、SMB 和 WebDAV 上的 STRM 文件。每个文件应只包含一个可访问的 HTTP 或 HTTPS 视频地址。剧集收录后可以按季选集，每集单独记住播放进度。</p>
+      </details>
+      <details>
+        <summary>怎样开启 AI 实时 2D 转 3D？</summary>
+        <p>播放时点一下控制栏上的「3D」，再到「画面 → 屏幕」调节「立体深度」。再点一次「3D」就能回到平面画面。转换在设备上完成，不改动原片。</p>
+        <p>支持兼容的单目 SDR 视频，包括 2D 电影、普通视频、65° 和 144° 全景视频，以及单眼 VR180 和 VR360。播放 HDR、Insta360 视频原片、鱼眼、立方体或已有立体画面的视频时，不显示转换按钮。</p>
+      </details>
+      <details>
+        <summary>支持哪些 Insta360 全景原片？</summary>
+        <p>支持 X4、X5 双轨全景视频和 EVO 180° 双目视频。EVO 的 00 和 10 两个文件请保留在同一目录。暂不支持子弹时间。可查看 X3、X4、X5 的双鱼眼 INSP 全景照片及拼接后的全景 JPG。</p>
+      </details>
+      <details>
+        <summary>播放 VR 影片时，怎样调整视角或开启透视？</summary>
+        <p>AV Portal 会自动识别常见的 180°、360° 与鱼眼格式。捏住画面拖动就能调整视角。播放带兼容透明遮罩的鱼眼视频时，可以开启透视（Passthrough），让画面中的人物出现在房间里。</p>
+      </details>
+      <details>
+        <summary>怎样在文件夹里立体浏览普通照片和全景图？</summary>
+        <p>开启自动 3D 后，直接浏览本地、SMB 或 WebDAV 文件夹，兼容的普通照片会自动生成立体效果，无需导入相册逐张转换。生成期间可先看平面图。原图保持不变，此功能不批量导出空间照片文件。</p>
+        <p>支持原生空间照片。兼容的单目全景照片也能开启「空间效果」，保留原来的全景视角。</p>
+      </details>
+      <details>
+        <summary>我的服务器或网盘能用吗？</summary>
+        <p>本地文件和可写 SMB 共享支持整理文件。网盘需要提供 WebDAV 地址，连接为只读。Jellyfin 和 Emby 需要提供可直接播放的原片，不支持必须由服务器转码的版本。远端播放需要支持按字节范围读取。DLNA 仅用于局域网浏览和播放。</p>
+      </details>
       <h2>常见问题</h2>
+      <details>
+        <summary>为什么找不到外挂字幕？</summary>
+        <p>在「片源 → 授权文件夹」选择影片和字幕所在的目录。在播放面板打开「字幕 → 本地载入」。自动选择时请检查「设置 → 播放 → 默认字幕」，并将字幕命名为「片名.zh-Hans.srt」等同名文件。</p>
+      </details>
       <details>
         <summary>怎样切换界面和在线资料的语言？</summary>
         <p>在「设置」左下角打开「语言 / Language」，选择「跟随系统」「中文」或「English」。在「设置 → 资料来源」单独选择在线资料语言。更改偏好会保留已有资料。想更新某个已匹配的作品，在「纠正匹配」里选择「刷新匹配」。缺少译文时会使用来源的默认内容。</p>
       </details>
       <details>
         <summary>第一次打开，怎样播放自己的视频？</summary>
-        <p>在媒体库点「浏览片源」，选择「打开文件」或「系统相簿」。想让整个文件夹出现在媒体库里，可先点「授权文件夹」，再从目录菜单选择「添加到媒体库」。</p>
+        <p>在空媒体库选择「打开视频或照片」，或在「片源」选择「系统相簿」。想让整个文件夹出现在媒体库里，选择「添加文件夹到媒体库 → 授权文件夹」，选中目录后点「收录此目录」。</p>
       </details>
       <details>
         <summary>怎样连接家里的 NAS？</summary>
         <p>让 Apple Vision Pro 和 NAS 接入同一局域网，确认 NAS 已启用 SMB。打开「片源 → 添加服务器」，选择 SMB，查找附近的服务器或输入主机地址，再填写共享名和有读取权限的账号。首次连接时请允许访问本地网络。</p>
+      </details>
+      <details>
+        <summary>怎样连接飞牛影视？</summary>
+        <p>让 Apple Vision Pro 和飞牛 NAS 连上同一个局域网。在 AV Portal 打开「片源 → 添加服务器 → Jellyfin」。飞牛影视已提供兼容接口，无需另装 Jellyfin。</p>
+        <p>在「服务器地址」里填入飞牛 NAS 的地址和端口，例如 <code>http://192.168.1.20:8005</code>。把示例中的 IP 换成你自己的 NAS 地址。HTTP 连接不加密，请只在可信的局域网内使用。</p>
+        <p>保持 Quick Connect 关闭，输入飞牛影视账号和密码，点「登录」。如果能登录却看不到影片，请管理员在飞牛影视的「设置 → 影视服务器 → 用户」里检查该账号的<a href="https://help.fnnas.com/articles/v1/media/create_users">媒体库访问权限</a>。</p>
       </details>
       <details>
         <summary>怎样连接 WebDAV、Jellyfin 或 Emby？</summary>
@@ -119,26 +156,66 @@
         <summary>怎样获取 FFmpeg 源码和重链接材料？</summary>
         <p><a href="sources/2ba1d79f571b9652492c11ffee1e9dbb84f1f3bdceaad1798d993d4fdf6486d5/FFmpeg-source.tar.gz">下载 FFmpeg 9.0.2 源码包（35 MiB）</a>，内含依赖源码、补丁、许可和构建说明。需要与你的版本匹配的源码或重链接材料，请将「设置 → 关于」中的版本和构建号发送至 <a href="mailto:phoenixray2000@gmail.com?subject=AV%20Portal%20LGPL">phoenixray2000@gmail.com</a>，我们会免费提供。</p>
       </details>
+      <h2>联系开发者</h2>
+      <a class="mail" href="mailto:phoenixray2000@gmail.com?subject=AV%20Portal%20%E6%8A%80%E6%9C%AF%E6%94%AF%E6%8C%81">phoenixray2000@gmail.com</a>
+      <p>在「设置 → 关于 → 问题反馈」可打开预填版本信息的邮件草稿。请补充片源类型和复现步骤，隐去私人文件名、服务器地址、账户、密码和令牌。</p>
       <footer><a href="privacy.html#zh">隐私政策</a></footer>
     </article>
     <article id="english" lang="en">
       <h1>Support</h1>
-      <p>Use AV Portal on Apple Vision Pro to organize and play your own videos from local storage, Photos, a NAS, Jellyfin or Emby. The app requires visionOS 26 or later and supports English and Simplified Chinese.</p>
-      <h2>Contact the developer</h2>
-      <a class="mail" href="mailto:phoenixray2000@gmail.com?subject=AV%20Portal%20Support">phoenixray2000@gmail.com</a>
-      <p>For playback issues, include the version and build from Settings → About, the source type and the steps that led to the issue. Omit personal filenames, server addresses, passwords and tokens.</p>
+      <p>Use AV Portal on Apple Vision Pro to organize and play your own videos from local storage, Photos, a NAS, Jellyfin, Emby or Feiniu (fnOS). The app requires visionOS 26 or later and supports English and Simplified Chinese.</p>
+      <h2>Check compatibility before buying</h2>
+      <p>Bring your own videos and photos. Play only media you have the right to use. One purchase includes all features, with no ads or subscriptions.</p>
+      <details>
+        <summary>Can I play my videos and disc images?</summary>
+        <p>Watch MP4, MKV, M2TS, spatial video, side-by-side and over-under 3D, 180°, 360°, and fisheye footage. Files with the same extension can use different codecs. Dolby Vision requires compatible 2D content. Passthrough requires fisheye footage with a compatible alpha mask.</p>
+        <p>Open unencrypted Blu-ray, UHD Blu-ray, 3D Blu-ray, and DVD-Video ISOs locally or over SMB and choose titles and chapters. Encrypted discs are unsupported.</p>
+        <p>Open STRM files from local folders, SMB or WebDAV. Each file should contain a single accessible HTTP or HTTPS video URL. Add a series to your library to browse by season and resume each episode separately.</p>
+      </details>
+      <details>
+        <summary>How do I turn on real-time AI 2D to 3D conversion?</summary>
+        <p>Tap 3D during playback, then go to Picture → Screen to adjust 3D Depth. Tap 3D again to return to 2D. Conversion runs on your device and leaves the original file intact.</p>
+        <p>Compatible monoscopic SDR video includes 2D movies, regular videos, 65° and 144° panoramas, VR180 and VR360. The conversion button is hidden for HDR, original Insta360 video files, fisheye, cubemap and stereoscopic footage.</p>
+      </details>
+      <details>
+        <summary>Which Insta360 originals can I open?</summary>
+        <p>Play X4 and X5 dual-track 360° footage and EVO 180° stereo pairs. Keep the EVO 00 and 10 files together in one folder. Bullet Time is unsupported. View dual-fisheye INSP photos from X3, X4, and X5 cameras and stitched panoramic JPEGs.</p>
+      </details>
+      <details>
+        <summary>How do I adjust my view or use Passthrough in VR videos?</summary>
+        <p>AV Portal detects common 180°, 360° and fisheye formats. Pinch and drag to change your view. For fisheye videos with a compatible alpha mask, turn on Passthrough to see the people in the video appear in your room.</p>
+      </details>
+      <details>
+        <summary>How do I browse photos and panoramas in 3D by folder?</summary>
+        <p>Turn on automatic 3D and open a local, SMB or WebDAV folder. Compatible photos appear in 3D as you browse, without importing them into Photos or converting them individually. You can view them in 2D while they load. Originals stay intact. Batch export of spatial photos is unavailable.</p>
+        <p>View native spatial photos, or turn on Spatial Effect for a compatible monoscopic panorama to add depth while keeping the original field of view.</p>
+      </details>
+      <details>
+        <summary>Will my server or cloud storage work?</summary>
+        <p>Manage files in local folders and writable SMB shares. Cloud storage needs a WebDAV address for read-only access. Jellyfin and Emby require originals that can play directly. Versions that require server transcoding are unsupported. Network playback needs byte-range support. DLNA is for browsing and playback on the local network only.</p>
+      </details>
       <h2>Common questions</h2>
+      <details>
+        <summary>Why can’t I find my external subtitles?</summary>
+        <p>In Sources → Allow Folder Access, select the folder containing the movie and subtitles. During playback, choose Subtitles → Local File. For automatic selection, check Settings → Playback → Default Subtitles and match names, such as Movie.mkv and Movie.en.srt.</p>
+      </details>
       <details>
         <summary>How do I change the language?</summary>
         <p>In Settings (设置), open 语言 / Language at the bottom left. Choose System Default, 中文, or English. Choose a separate metadata language in Settings → Metadata Sources. Existing titles stay as saved. To update a matched title, choose Fix Match → Refresh Match. Missing translations use the source’s default text.</p>
       </details>
       <details>
         <summary>How do I play my first video?</summary>
-        <p>From the empty library, select Browse Sources, then Open File or Photo Library. To add a folder to your library, grant access with Allow Folder Access and choose Add to Library from the folder menu.</p>
+        <p>Select Open Video or Photo in an empty library, or choose Sources → Photo Library. To add a folder to your library, choose Add Folder to Library → Allow Folder Access. Select a folder and choose Include This Folder.</p>
       </details>
       <details>
         <summary>How do I connect to a NAS at home?</summary>
         <p>Connect Apple Vision Pro to the same local network as your NAS and enable SMB on the NAS. Open Sources → Add Server, choose SMB, then discover the server or enter its address. Enter the share name and an account with read access. Allow Local Network access when prompted.</p>
+      </details>
+      <details>
+        <summary>How do I connect to Feiniu (fnOS)?</summary>
+        <p>Connect Apple Vision Pro and your Feiniu NAS to the same local network. In AV Portal, choose Sources → Add Server → Jellyfin. Feiniu has a built-in Jellyfin interface, so you can skip installing Jellyfin.</p>
+        <p>In Server URL, enter the address and port of your NAS, such as <code>http://192.168.1.20:8005</code>. Replace the example IP address with your own. HTTP is unencrypted, so use it only on a trusted local network.</p>
+        <p>Leave Quick Connect off, enter your Feiniu media username and password, then select Sign In. If your library is missing after sign-in, ask your administrator to check your <a href="https://help.fnnas.com/articles/v1/media/create_users" hreflang="zh-Hans">library permissions</a> in Feiniu’s media server settings under Users.</p>
       </details>
       <details>
         <summary>How do I connect to WebDAV, Jellyfin or Emby?</summary>
@@ -168,6 +245,9 @@
         <summary>How do I get the FFmpeg source and relinking materials?</summary>
         <p><a href="sources/2ba1d79f571b9652492c11ffee1e9dbb84f1f3bdceaad1798d993d4fdf6486d5/FFmpeg-source.tar.gz">Download the FFmpeg 9.0.2 source archive (35 MiB)</a> for dependency sources, patches, licenses and build instructions. For source or relinking materials matching your build, email the version and build number from Settings → About to <a href="mailto:phoenixray2000@gmail.com?subject=AV%20Portal%20LGPL">phoenixray2000@gmail.com</a>. We’ll provide them free of charge.</p>
       </details>
+      <h2>Contact the developer</h2>
+      <a class="mail" href="mailto:phoenixray2000@gmail.com?subject=AV%20Portal%20Support">phoenixray2000@gmail.com</a>
+      <p>Choose Settings → About → Send Feedback for an editable email with version details. Add the source type and steps to reproduce the issue. Omit private filenames, server addresses, accounts, passwords, and tokens.</p>
       <footer><a href="privacy.html#en">Privacy policy</a></footer>
     </article>
   </main>
