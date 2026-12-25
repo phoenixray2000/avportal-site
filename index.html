@@ -132,6 +132,7 @@
         <summary>怎样连接 WebDAV、Jellyfin 或 Emby？</summary>
         <p>打开「片源 → 添加服务器」，选择对应的协议。WebDAV 请填写根地址，连接后只能读取文件。Jellyfin 和 Emby 请填写服务器地址并登录。Jellyfin 也可用 Quick Connect，在已登录的客户端确认连接码。</p>
         <p>Jellyfin 和 Emby 默认不同步进度。想在其他设备上续播，可在连接设置中开启「与服务器同步播放进度」。清除本机历史不会删除服务器上的记录。</p>
+        <p>Emby 支持自定义客户端标识。如果服务器管理员有特定要求，可在「客户端标识（可选）」中分别填写 User-Agent、Client（客户端名称）和 Version（版本号）。各项均可独立设置，留空使用 AV Portal 的默认值。已添加的服务器可通过「编辑连接」修改。</p>
       </details>
       <details>
         <summary>怎样播放 DLNA 服务器上的视频？</summary>
@@ -147,6 +148,13 @@
         <p>在影片的「刮削资料」或「纠正匹配」中选择 Trakt，搜索片名并确认匹配。也可以在「目录规则 → 自动补全新片资料」选择 Trakt，让新收录的影片自动匹配。选择「关闭」即可停止自动查询。</p>
         <p>无需登录 Trakt。资料和配图缓存在设备上，观看记录不会发送给 Trakt。</p>
         <p lang="en">AV Portal uses Trakt but is not endorsed or certified by Trakt</p>
+      </details>
+      <details>
+        <summary>怎样配置番号查询？</summary>
+        <p>打开「设置 → 资料来源 → 番号查询」，填写兼容的 HTTPS 资料源网址并保存。AV Portal 不预设资料源网址，留空时仅在本地识别番号。</p>
+        <p>请填写番号服务器的域名（<code>example.com</code>）或完整详情页地址（<code>https://example.com/videos/vod/movies/detail/-/id=idxxxx/</code>）。资料源需要支持按发行番号（DVD ID）或内容 ID 查询，并返回兼容的 JSON 格式资料。</p>
+        <p>配置完成后，在影片的「刮削资料」或「纠正匹配」中选择「番号查询」，输入完整番号或内容 ID，即可查找影片资料和封面。</p>
+        <p>若要停用在线番号查询，清空资料源网址并保存即可。</p>
       </details>
       <details>
         <summary>清除观看历史后，为什么还能续播？</summary>
@@ -221,6 +229,7 @@
         <summary>How do I connect to WebDAV, Jellyfin or Emby?</summary>
         <p>Open Sources → Add Server and choose the protocol. For WebDAV, enter the root URL. Access is read-only. For Jellyfin or Emby, enter the server address and sign in. With Jellyfin Quick Connect, confirm the code in a client where you’re already signed in.</p>
         <p>Progress sync is off by default for Jellyfin and Emby. To resume on other devices, turn on Sync playback progress with server in the connection settings. Clearing local history leaves server records intact.</p>
+        <p>Emby supports custom client identification. If your server administrator requires specific values, enter the User-Agent, Client (client name), and Version under Client Identity (Optional). Each field can be configured independently. Leave any field blank to use AV Portal’s default value. For an existing server, choose Edit Connection to change these settings.</p>
       </details>
       <details>
         <summary>How do I play videos from a DLNA server?</summary>
@@ -236,6 +245,13 @@
         <p>Open Find Metadata or Fix Match for a title, choose Trakt, search by title and confirm the match. To match new titles automatically, choose Trakt under Folder Rules → Fetch Metadata for New Videos for that folder. Choose Off to turn automatic lookups off.</p>
         <p>No Trakt account is needed. AV Portal caches metadata and artwork on your device and does not send your watch history to Trakt.</p>
         <p id="trakt">AV Portal uses Trakt but is not endorsed or certified by Trakt</p>
+      </details>
+      <details>
+        <summary>How do I set up Catalog Lookup?</summary>
+        <p>Open Settings → Metadata Sources → Catalog Lookup, enter a compatible HTTPS source URL, and choose Save. AV Portal does not include a preset source URL. Leaving it blank keeps catalog number recognition local.</p>
+        <p>Enter the catalog server’s domain name (<code>example.com</code>) or the full URL of a title’s details page (<code>https://example.com/videos/vod/movies/detail/-/id=idxxxx/</code>). The service must support lookups by release number (DVD ID) or content ID and return metadata in a compatible JSON format.</p>
+        <p>Once configured, open Find Metadata or Fix Match for a video, choose Catalog Lookup, and enter the full catalog number or content ID to retrieve metadata and cover artwork.</p>
+        <p>To disable online catalog lookups, clear the source URL and choose Save.</p>
       </details>
       <details>
         <summary>Why does playback resume after I clear my history?</summary>
