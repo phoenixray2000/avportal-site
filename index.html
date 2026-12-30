@@ -75,8 +75,12 @@
     <article id="chinese">
       <h1>技术支持</h1>
       <p>用 AV Portal 在 Apple Vision Pro 上整理和播放本地文件、系统相簿、NAS、Jellyfin、Emby 和飞牛影视中的个人影片。需要 visionOS 26 或更高版本，支持简体中文和英文。</p>
+      <h2>试用、买断与恢复购买</h2>
+      <p>免费下载后，可以直接买断，也可以选择「免费试用 7 天」。从首次领取起，全部功能可用 168 小时。最后 24 小时内，打开主界面会看到到期提醒。</p>
+      <p>到期不会自动扣费或删除资料，也不会打断正在播放的影片。到期后回到主界面或重新打开 App，需要买断才能继续使用任何功能，包括访问或导出已导入的文件。请提前另存需要的文件。</p>
+      <p>试用期间，可在「设置 → 关于 → 购买与恢复」买断。换设备或重装后，用原 Apple 账户在购买页选择「恢复购买」，即可恢复买断权益或剩余的试用时间。恢复购买不会重新计算 7 天。</p>
       <h2>购买前确认兼容性</h2>
-      <p>请自备有权使用的影片和照片。一次购买即可使用全部功能，无广告、无订阅。</p>
+      <p>请自备有权使用的影片和照片。无广告、无订阅。</p>
       <details>
         <summary>我的视频和光盘镜像能播放吗？</summary>
         <p>支持 MP4、MKV、M2TS、空间视频、左右与上下 3D、180°、360° 和鱼眼视频。相同扩展名可能使用不同编码。杜比视界限兼容的 2D 片源，透视播放需要带兼容透明遮罩的鱼眼视频。</p>
@@ -84,7 +88,7 @@
         <p>支持打开本地、SMB 和 WebDAV 上的 STRM 文件。每个文件应只包含一个可访问的 HTTP 或 HTTPS 视频地址。剧集收录后可以按季选集，每集单独记住播放进度。</p>
       </details>
       <details>
-        <summary>怎样开启 AI 实时 2D 转 3D？</summary>
+        <summary>怎样开启实时 2D 转 3D？</summary>
         <p>播放时点一下控制栏上的「3D」，再到「画面 → 屏幕」调节「立体深度」。再点一次「3D」就能回到平面画面。转换在设备上完成，不改动原片。</p>
         <p>支持兼容的单目 SDR 视频，包括 2D 电影、普通视频、65° 和 144° 全景视频，以及单眼 VR180 和 VR360。播放 HDR、Insta360 视频原片、鱼眼、立方体或已有立体画面的视频时，不显示转换按钮。</p>
       </details>
@@ -131,6 +135,7 @@
       <details>
         <summary>怎样连接 WebDAV、Jellyfin 或 Emby？</summary>
         <p>打开「片源 → 添加服务器」，选择对应的协议。WebDAV 请填写根地址，连接后只能读取文件。Jellyfin 和 Emby 请填写服务器地址并登录。Jellyfin 也可用 Quick Connect，在已登录的客户端确认连接码。</p>
+        <p>建议优先使用 HTTPS。通过 HTTP 连接 WebDAV 时，文件路径和内容不会加密。用局域网 IP 地址通过 HTTP Basic 登录时，账号和密码也会明文传输。请仅在可信的局域网内使用这种方式。</p>
         <p>Jellyfin 和 Emby 默认不同步进度。想在其他设备上续播，可在连接设置中开启「与服务器同步播放进度」。清除本机历史不会删除服务器上的记录。</p>
         <p>Emby 支持自定义客户端标识。如果服务器管理员有特定要求，可在「客户端标识（可选）」中分别填写 User-Agent、Client（客户端名称）和 Version（版本号）。各项均可独立设置，留空使用 AV Portal 的默认值。已添加的服务器可通过「编辑连接」修改。</p>
       </details>
@@ -158,11 +163,17 @@
       </details>
       <details>
         <summary>清除观看历史后，为什么还能续播？</summary>
-        <p>「清除通用历史」和「清除本库历史」会保留播放进度。「设置 → 存储与备份 → 清空全部逐片资料」会永久删除所有媒体库的进度、收藏、已保存字幕、手动资料和逐片设置等数据。原文件和收录规则会保留。</p>
+        <p>「清除通用历史」和「清除本库历史」会保留播放进度。「设置 → 存储与同步 → 清空全部逐片资料…」会永久删除所有媒体库的进度、收藏、已保存字幕、手动资料和逐片设置等数据。原文件和收录规则会保留。</p>
+      </details>
+      <details>
+        <summary>升级时，为什么要选择保留哪套资料？</summary>
+        <p>如果旧版在本机留下多套资料，升级时可能会看到「选择要保留的本机资料」。只能保留一套。请先核对媒体库和修改时间，确认要保留的文件已有独立副本。</p>
+        <p>只有确认「删除其他资料」后，未选中的资料才会从本机和对应的 iCloud 永久删除，包括导入文件。关闭日常同步不会取消这次删除。如果对应账户未登录，App 会在该账户下次登录后继续处理。若云端资料已有更新，App 会再次请你确认。</p>
       </details>
       <details>
         <summary>怎样获取 FFmpeg 源码和重链接材料？</summary>
-        <p><a href="sources/2ba1d79f571b9652492c11ffee1e9dbb84f1f3bdceaad1798d993d4fdf6486d5/FFmpeg-source.tar.gz">下载 FFmpeg 9.0.2 源码包（35 MiB）</a>，内含依赖源码、补丁、许可和构建说明。需要与你的版本匹配的源码或重链接材料，请将「设置 → 关于」中的版本和构建号发送至 <a href="mailto:phoenixray2000@gmail.com?subject=AV%20Portal%20LGPL">phoenixray2000@gmail.com</a>，我们会免费提供。</p>
+        <p><a href="sources/4e24ef74d81a88897f3ac0db95ab59944b8ebf73bdef0f6bc13b581cc1742a3f/FFmpeg-source.tar.gz">下载 AV Portal 1.0（920）的 FFmpeg 源码包（57.4 MiB）</a>，内含依赖源码、补丁、许可和构建说明。<a href="sources/2ba1d79f571b9652492c11ffee1e9dbb84f1f3bdceaad1798d993d4fdf6486d5/FFmpeg-source.tar.gz">旧版源码包（35 MiB）</a>仍可下载。</p>
+        <p>要获取与已安装版本匹配的材料，请在「设置 → 关于」长按「第三方许可」，选择「下载播放库源码」或「申请重新链接材料」。也可把版本和构建号发至 <a href="mailto:phoenixray2000@gmail.com?subject=AV%20Portal%20LGPL">phoenixray2000@gmail.com</a>。自你收到该版本之日起至少三年内，我们会按请求免费提供相应材料。</p>
       </details>
       <h2>联系开发者</h2>
       <a class="mail" href="mailto:phoenixray2000@gmail.com?subject=AV%20Portal%20%E6%8A%80%E6%9C%AF%E6%94%AF%E6%8C%81">phoenixray2000@gmail.com</a>
@@ -172,8 +183,12 @@
     <article id="english" lang="en">
       <h1>Support</h1>
       <p>Use AV Portal on Apple Vision Pro to organize and play your own videos from local storage, Photos, a NAS, Jellyfin, Emby or Feiniu (fnOS). The app requires visionOS 26 or later and supports English and Simplified Chinese.</p>
+      <h2>Free trial, lifetime access and restoring purchases</h2>
+      <p>Download AV Portal for free. Buy lifetime access right away or select “Start 7-day free trial” for 168 hours of full access from the time you first redeem the trial. You’ll see a reminder in the main window during the last 24 hours.</p>
+      <p>When the trial ends, you won’t be charged, your data won’t be deleted, and any video you’re watching will keep playing. Once you return to the main window or reopen the app, all features require a purchase, including viewing or exporting imported files. Save a separate copy of any files you need before the trial ends.</p>
+      <p>During the trial, go to Settings → About → Purchase and Restore to buy lifetime access. After reinstalling or switching devices, use the same Apple Account and select Restore Purchases on the purchase screen. This restores lifetime access or the remaining trial time. It doesn’t restart the trial.</p>
       <h2>Check compatibility before buying</h2>
-      <p>Bring your own videos and photos. Play only media you have the right to use. One purchase includes all features, with no ads or subscriptions.</p>
+      <p>Bring your own videos and photos. Play only media you have the right to use. There are no ads or subscriptions.</p>
       <details>
         <summary>Can I play my videos and disc images?</summary>
         <p>Watch MP4, MKV, M2TS, spatial video, side-by-side and over-under 3D, 180°, 360°, and fisheye footage. Files with the same extension can use different codecs. Dolby Vision requires compatible 2D content. Passthrough requires fisheye footage with a compatible alpha mask.</p>
@@ -181,7 +196,7 @@
         <p>Open STRM files from local folders, SMB or WebDAV. Each file should contain a single accessible HTTP or HTTPS video URL. Add a series to your library to browse by season and resume each episode separately.</p>
       </details>
       <details>
-        <summary>How do I turn on real-time AI 2D to 3D conversion?</summary>
+        <summary>How do I turn on real-time 2D to 3D conversion?</summary>
         <p>Tap 3D during playback, then go to Picture → Screen to adjust 3D Depth. Tap 3D again to return to 2D. Conversion runs on your device and leaves the original file intact.</p>
         <p>Compatible monoscopic SDR video includes 2D movies, regular videos, 65° and 144° panoramas, VR180 and VR360. The conversion button is hidden for HDR, original Insta360 video files, fisheye, cubemap and stereoscopic footage.</p>
       </details>
@@ -228,6 +243,7 @@
       <details>
         <summary>How do I connect to WebDAV, Jellyfin or Emby?</summary>
         <p>Open Sources → Add Server and choose the protocol. For WebDAV, enter the root URL. Access is read-only. For Jellyfin or Emby, enter the server address and sign in. With Jellyfin Quick Connect, confirm the code in a client where you’re already signed in.</p>
+        <p>Use HTTPS whenever possible. Over HTTP, WebDAV file paths and contents are unencrypted. If you sign in to a local IP address using Basic authentication over HTTP, your username and password also travel in plain text. Use this option only on a trusted local network.</p>
         <p>Progress sync is off by default for Jellyfin and Emby. To resume on other devices, turn on Sync playback progress with server in the connection settings. Clearing local history leaves server records intact.</p>
         <p>Emby supports custom client identification. If your server administrator requires specific values, enter the User-Agent, Client (client name), and Version under Client Identity (Optional). Each field can be configured independently. Leave any field blank to use AV Portal’s default value. For an existing server, choose Edit Connection to change these settings.</p>
       </details>
@@ -255,11 +271,17 @@
       </details>
       <details>
         <summary>Why does playback resume after I clear my history?</summary>
-        <p>Clearing shared or library history preserves playback positions. Choosing Settings → Storage &amp; Backup → Clear All Video Data permanently deletes progress, favorites, saved subtitles, manual edits and other per-title data across all libraries. Your original files and folder rules are preserved.</p>
+        <p>Clearing shared or library history preserves playback positions. Choosing Settings → Storage &amp; Sync → Clear All Video Data… permanently deletes progress, favorites, saved subtitles, manual edits and other per-title data across all libraries. Your original files and folder rules are preserved.</p>
+      </details>
+      <details>
+        <summary>Why am I asked to choose which data to keep after updating?</summary>
+        <p>If an older version left several sets of data on your device, you may see “Choose which local data to keep.” You can keep only one set. Check the library names and modification dates, and make sure you have separate copies of the files you need.</p>
+        <p>Only after you confirm “Delete Other Data” will AV Portal permanently delete the other sets, including imported files, from this device and the corresponding iCloud accounts. Turning off routine sync does not cancel that deletion. If an account is signed out, the app resumes the deletion the next time you sign in to that account. If the cloud data has changed, the app asks you to confirm again.</p>
       </details>
       <details>
         <summary>How do I get the FFmpeg source and relinking materials?</summary>
-        <p><a href="sources/2ba1d79f571b9652492c11ffee1e9dbb84f1f3bdceaad1798d993d4fdf6486d5/FFmpeg-source.tar.gz">Download the FFmpeg 9.0.2 source archive (35 MiB)</a> for dependency sources, patches, licenses and build instructions. For source or relinking materials matching your build, email the version and build number from Settings → About to <a href="mailto:phoenixray2000@gmail.com?subject=AV%20Portal%20LGPL">phoenixray2000@gmail.com</a>. We’ll provide them free of charge.</p>
+        <p><a href="sources/4e24ef74d81a88897f3ac0db95ab59944b8ebf73bdef0f6bc13b581cc1742a3f/FFmpeg-source.tar.gz">Download the FFmpeg source archive for AV Portal 1.0 (920) (57.4 MiB)</a> for dependency sources, patches, licenses and build instructions. The <a href="sources/2ba1d79f571b9652492c11ffee1e9dbb84f1f3bdceaad1798d993d4fdf6486d5/FFmpeg-source.tar.gz">earlier archive (35 MiB)</a> remains available.</p>
+        <p>For materials matching your installed build, go to Settings → About, press and hold Third-Party Licenses, then choose Download Playback Source Code or Request Relinking Materials. You can also email your version and build number to <a href="mailto:phoenixray2000@gmail.com?subject=AV%20Portal%20LGPL">phoenixray2000@gmail.com</a>. We’ll provide the corresponding materials free of charge on request for at least three years from the date you receive that version.</p>
       </details>
       <h2>Contact the developer</h2>
       <a class="mail" href="mailto:phoenixray2000@gmail.com?subject=AV%20Portal%20Support">phoenixray2000@gmail.com</a>
