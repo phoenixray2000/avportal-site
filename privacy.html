@@ -25,12 +25,16 @@
   <main>
     <article lang="zh-CN" id="zh">
       <h1 id="app-zh">AV Portal 隐私政策</h1>
-      <p>更新日期 <time datetime="2026-12-27">2026 年 12 月 27 日</time></p>
+      <p>更新日期 <time datetime="2026-12-30">2026 年 12 月 30 日</time></p>
       <p>你可以直接在设备上播放影片和管理媒体库，无需注册 AV Portal 账号。观看记录默认保存在设备上。AV Portal 不投放广告，也不跨 App 或网站追踪你。</p>
 
       <h2>试用与购买</h2>
       <p>Apple 处理试用、买断和恢复购买。AV Portal 在设备上通过 StoreKit 核验交易，用首次领取时间计算试用截止时间。确认到期提醒后，设备会记住这次试用的截止时间，避免重复提醒。AV Portal 不向开发者发送购买凭证，也不把凭证或提醒记录写入媒体库、手动备份或 iCloud 同步。</p>
-      <p>试用到期不会自动扣费或删除资料。未买断时，无法使用 App 的任何功能，包括访问或导出已导入的文件。请在试用结束前另存需要的文件。</p>
+      <p>试用到期不会自动扣费或删除资料。到期后回到主界面或重新打开 App，需买断才能继续播放或管理媒体，包括访问或导出已导入的文件。请提前另存需要的文件。无需试用或购买，即可在购买页离线阅读本政策。</p>
+
+      <h2>第三方数据保护</h2>
+      <p>AV Portal 要求所有接收用户数据的第三方提供与本政策及 Apple《App 审核指南》要求同等的保护。接收方应仅为提供你选择的服务和保障服务安全使用必要的数据，防止未经授权的访问和披露，只在必要或法律要求的期限内保留数据，并依法处理查阅、更正和删除请求。</p>
+      <p>查询作品、配图或字幕时，设备通过 HTTPS 直接联系相应服务。开发者不经手这些查询。App 不会向这些服务上传原片、媒体库清单、观看记录或片源密码。你可以改用本地 NFO、配图和字幕。</p>
 
       <h2>观看记录、进度与删除</h2>
       <p>为了续播和显示最近观看，App 在本机数据库中保存可恢复片源的标识（例如文件书签、NAS 共享及相对路径）、片名、观看时间、进度、时长及逐片播放设置。每个历史列表最多保留最近 30 天内的 50 条，缩略图单独缓存并随条目移除。观看排行按日保留最近 30 天的计数。每个来源保留最近 100 个项目的访问时间，用于排序。含查询参数、片段或登录信息的播放网址仅用于本次会话。媒体库索引、封面缓存和保存的字幕存放在 App 的本地数据目录。普通 App 数据可能随你的系统备份设置备份。</p>
@@ -61,23 +65,22 @@
       <h2>在线查找作品与封面</h2>
       <p>你可以使用本地文件名、NFO 和本地图片建库。手动查询、刷新在线匹配或选择目录补全时，App 会直接联系所选来源。为目录开启「自动补全新片资料」后，扫描新增影片时也会查询。你可以在该目录的「目录规则」中关闭它。查询用的片名或编号可能来自文件名、NFO、媒体服务器资料或你输入的文字。</p>
       <dl>
-        <dt>Trakt</dt><dd>api.trakt.tv 按查询需要接收规范化片名、电影或剧集类型、年份、季集、语言以及 IMDb 或 Trakt 编号。请求携带应用标识和版本，无需登录 Trakt，不发送观看记录。配图从 media.trakt.tv 按图片地址下载并缓存在设备上。<br><span lang="en">AV Portal uses Trakt but is not endorsed or certified by Trakt</span></dd>
-        <dt>Bangumi 番组计划</dt><dd>api.bgm.tv 使用你的个人访问令牌，按动画片名或条目编号查询资料和分集列表。封面服务器为 lain.bgm.tv、lain.bangumi.tv 或 lain.chii.in。</dd>
-        <dt>AniList</dt><dd>graphql.anilist.co 接收动画片名或 AniList 作品编号。</dd>
+        <dt>Trakt</dt><dd>api.trakt.tv 按查询需要接收规范化片名、电影或剧集类型、年份、季集、语言以及 IMDb 或 Trakt 编号。无需登录 Trakt。查看已匹配作品的演职员时，App 可能按作品编号补取资料。配图和人物头像从 media.trakt.tv 下载并缓存在设备上。<br><span lang="en">AV Portal uses Trakt but is not endorsed or certified by Trakt</span></dd>
+        <dt>动画资料</dt><dd>你选择的动画资料服务会收到片名或条目编号，用于查找作品和分集资料。需要登录授权时，App 会向该服务发送你的个人访问令牌。加载封面时，相应的图片服务器会收到图片请求。</dd>
         <dt>你配置的番号资料源</dt><dd>接收方是你在「设置 → 资料来源」填写的 HTTPS 服务。查询会发送发行番号（DVD ID）或内容 ID。下载封面时，资料源返回的图片服务器还会收到对应的图片请求。网址留空时，番号仅在本地识别。</dd>
       </dl>
-      <p>Bangumi 个人访问令牌保存在本设备的钥匙串中，仅用于 Bangumi。你可以在「设置 → 资料来源」移除接入，也可在服务方撤销个人凭据。「设置 → 存储与同步 → 清空全部刮削资料」可清除所有库的在线匹配和对应配图，保留手动修改和来源配置。</p>
+      <p>你可以在「设置 → 资料来源」查看服务名称和移除接入。个人访问令牌保存在本设备的钥匙串中，只发给签发令牌的服务。你也可以在该服务撤销令牌。「设置 → 存储与同步 → 清空全部刮削资料」可清除所有库的在线匹配和对应配图，保留手动修改和来源配置。</p>
 
       <h2>在线字幕</h2>
-      <p>「字幕 → 在线搜索」会预填去掉扩展名的文件名或片名。你可以先编辑。点「搜索」或提交输入框时，App 会向 The Subtitle Database 发送查询。</p>
-      <dl>
-        <dt>The Subtitle Database</dt><dd>api.thesubtitledb.org 接收搜索词中的发行文件名或整理后的片名，以及适用的季集、所选语言和客户端名称 AVPortal。选中结果后，从该域名或 files.thesubtitledb.org 下载字幕。</dd>
-      </dl>
+      <p>「字幕 → 在线搜索」会显示接收查询的字幕服务，并预填去掉扩展名的文件名或片名。你可以先删去私人信息。提交搜索后，字幕服务会收到搜索词中的发行文件名或整理后的片名，以及适用的季集、所选语言和客户端名称 AVPortal。选中结果后，App 才会向该服务或其文件服务器请求相应字幕。</p>
+
       <h2>在线请求与数据保留</h2>
-      <p>上述在线服务可以看到连接的 IP 地址和请求的资源。使用个人令牌时，相应服务可以将请求与该服务账号关联。The Subtitle Database 说明其保留常规请求日志和 IP 地址，用于限流和防止滥用。各服务按自己的政策保存和删除服务端数据。在 App 中清理数据会清理设备上的副本。</p>
+      <p>服务方可以看到连接的 IP 地址、请求的资源和客户端信息（如应用名称和版本）。请求日志可能包含搜索词。使用个人令牌时，服务方可以将查询与你的账号关联。Trakt 按应用标识和公网 IP 地址限制查询频率。字幕服务说明其保留常规请求日志和 IP 地址，用于限流和防止滥用。</p>
+      <p>部分服务未公布查询日志的具体保留期限。清除本机资料、停止查询或撤销令牌不会删除服务方已保存的记录。你可以直接向服务方申请删除，或通过下方邮箱联系开发者协助。</p>
 
       <h2>技术支持与网页访问</h2>
-      <p>「问题反馈」会打开可编辑的邮件草稿，预填 App 版本、构建号、系统版本、设备型号和界面语言。你可以修改或取消发送。你主动发送的支持邮件会包含发件地址和你提供的内容，开发者用它们回复问题、排查故障和处理你的请求。公开支持页和隐私政策由 GitHub Pages 托管，GitHub 会出于安全目的记录并保存访客的 IP 地址。从 App 的「设置 → 关于」阅读随包提供的隐私政策时，页面在设备上打开。</p>
+      <p>「问题反馈」会打开可编辑的邮件草稿，预填 App 版本、构建号、系统版本、设备型号和界面语言。你可以修改或取消发送。开发者通过 Gmail 接收你主动发送的支持邮件，用发件地址和你提供的内容回复问题、排查故障和处理你的请求。</p>
+      <p>公开支持页和隐私政策由 GitHub Pages 托管，GitHub 会出于安全目的记录并保存访客的 IP 地址。在购买页或「设置 → 关于」打开隐私政策时，App 读取设备上的副本，无需访问网站。</p>
 
       <h2>撤回授权与联系开发者</h2>
       <p>你可以在系统设置中撤回照片和本地网络权限。要停止自动查询，请在相应目录的「目录规则」中关闭「自动补全新片资料」，并在「设置 → 任务」取消仍在进行的查询。在「设置 → 资料来源」可以移除个人凭据，也可以清空「资料源网址」并保存。你可以继续用本地文件、NFO 和本地字幕。</p>
@@ -86,12 +89,16 @@
 
     <article lang="en" id="en">
       <h1 id="app-en">AV Portal Privacy Policy</h1>
-      <p>Updated <time datetime="2026-12-27">December 27, 2026</time></p>
+      <p>Updated <time datetime="2026-12-30">December 30, 2026</time></p>
       <p>You can play media and manage your library on your device without an AV Portal account. Viewing history is stored on your device by default. AV Portal does not serve ads or track you across apps or websites.</p>
 
       <h2>Trial and purchases</h2>
       <p>Apple handles trial redemption, purchases and restoration. AV Portal verifies transactions on your device through StoreKit and calculates the trial end date from the original redemption date. When you acknowledge the reminder, your device saves the end date to avoid repeating it. AV Portal does not send purchase receipts to the developer or include receipts or reminder data in your library, manual backups or iCloud sync.</p>
-      <p>Trial expiry does not trigger a charge or delete your data. All features, including viewing or exporting imported files, require a purchase after expiry. Save a separate copy of any files you need before the trial ends.</p>
+      <p>When your trial ends, you won’t be charged and your data stays on your device. Once you return to the main window or reopen the app, you’ll need to buy the app to play or manage media, including viewing or exporting imported files. Save a separate copy of any files you need before the trial ends. You can read this policy offline on the purchase screen without starting a trial or buying the app.</p>
+
+      <h2>How third parties must protect your data</h2>
+      <p>AV Portal requires every third party that receives user data to provide protection equivalent to that described in this policy and required by Apple’s App Review Guidelines. Recipients must use only the data needed to provide and secure the services you choose, prevent unauthorized access and disclosure, keep data only as long as necessary or required by law, and respond to requests for access, correction and deletion as required by law.</p>
+      <p>Your device contacts metadata, artwork and subtitle services directly over HTTPS. These requests do not pass through the developer. The app does not send these services your media files, library inventory, viewing history or media server passwords. You can use local NFO files, artwork and subtitles instead.</p>
 
       <h2>Viewing history, playback progress and deletion</h2>
       <p>To resume playback and show recent items, AV Portal keeps media references (such as file bookmarks or a NAS share and relative path), titles, viewing times, progress, duration and per-file playback settings in a local database. Each history list keeps up to 50 items from the last 30 days. Cached thumbnails are removed with those items. Daily play counts are kept for 30 days. For sorting, each source retains the last access time of up to 100 items. Playback URLs containing query parameters, fragments or sign-in details are session-only. The library index, cached artwork and saved subtitles are stored in the app’s local data directories. Ordinary app data may be included in device backups according to your system settings.</p>
@@ -122,23 +129,22 @@
       <h2>Online metadata and artwork</h2>
       <p>You can build a library from local filenames, NFO files and images. The app contacts the provider you select for a manual lookup, a match refresh or a folder lookup. Enabling automatic lookup for a folder also sends requests when scans discover new titles. You can switch it off in that folder’s rules. A search title or identifier can come from a filename, NFO metadata, media server metadata or text you enter.</p>
       <dl>
-        <dt>Trakt</dt><dd>Depending on the lookup, api.trakt.tv receives a normalized title, movie or show type, year, season and episode numbers, language, and IMDb or Trakt IDs. Requests identify the app and its version. No Trakt sign-in is required and watch history is not sent. Artwork is downloaded by URL from media.trakt.tv and cached on your device.<br><span lang="en">AV Portal uses Trakt but is not endorsed or certified by Trakt</span></dd>
-        <dt>Bangumi</dt><dd>api.bgm.tv receives an anime title or subject ID and your personal access token to retrieve metadata and episode listings. Artwork comes from lain.bgm.tv, lain.bangumi.tv or lain.chii.in.</dd>
-        <dt>AniList</dt><dd>graphql.anilist.co receives an anime title or AniList media ID.</dd>
+        <dt>Trakt</dt><dd>Depending on the lookup, api.trakt.tv receives a normalized title, movie or show type, year, season and episode numbers, language, and IMDb or Trakt IDs. No Trakt sign-in is required. When you view the cast and crew of a matched title, the app may use its ID to fetch missing details. The app downloads artwork and portraits from media.trakt.tv and caches them on your device.<br><span lang="en">AV Portal uses Trakt but is not endorsed or certified by Trakt</span></dd>
+        <dt>Anime metadata</dt><dd>The anime service you select receives a title or subject ID to look up metadata and episode listings. If the service requires authorization, the app sends it your personal access token. Loading a cover also sends an image request to the service’s image host.</dd>
         <dt>Your catalog number service</dt><dd>The recipient is the HTTPS service you enter under Settings → Metadata Sources. It receives a release number (DVD ID) or content ID. Retrieving artwork also contacts the image host returned by the service. Leaving the address blank keeps catalog number recognition local.</dd>
       </dl>
-      <p>Your Bangumi access token is stored in this device’s Keychain and used only for Bangumi. You can remove a connection in Settings → Metadata Sources or revoke the credential with the provider. Clear All Scraped Metadata under Settings → Storage &amp; Sync removes online matches and related artwork across all libraries while keeping your edits and provider settings.</p>
+      <p>You can see provider names and disconnect a service in Settings → Metadata Sources. The app stores your personal access token in this device’s Keychain and sends it only to the service that issued it. You can also revoke it with that service. Clear All Online Metadata under Settings → Storage &amp; Sync removes online matches and related artwork across all libraries while keeping your edits and provider settings.</p>
 
       <h2>Online subtitles</h2>
-      <p>Subtitles → Online Search suggests the filename without its extension or the media title. You can edit it first. Pressing Search or submitting the text field sends a request to The Subtitle Database.</p>
-      <dl>
-        <dt>The Subtitle Database</dt><dd>api.thesubtitledb.org receives the release name or a normalized title, applicable season and episode, selected language and the client name AVPortal. Selecting a result downloads the file from that domain or files.thesubtitledb.org.</dd>
-      </dl>
+      <p>Subtitles → Search Online shows which service will receive your query and suggests the filename without its extension or the media title. You can remove private information before searching. When you submit the search, the subtitle service receives the release name or normalized title, any applicable season and episode, the selected language and the client name AVPortal. The app requests the subtitle from the service or its file host only after you select a result.</p>
+
       <h2>Online requests and data retention</h2>
-      <p>Online services can see the connection’s IP address and the resource requested. A provider can associate requests made with a personal token with your account there. The Subtitle Database says it retains ordinary request logs and IP addresses for rate limiting and abuse prevention. Each provider applies its own retention and deletion policy. Clearing app data removes the copies held on your device.</p>
+      <p>Services can see your IP address, the requested resource and client details such as the app name and version. Request logs may include search terms. A service can link requests made with a personal token to your account. Trakt uses the app identifier and public IP address to limit request rates. The subtitle service says it keeps request logs and IP addresses to limit requests and prevent abuse.</p>
+      <p>Some services do not publish how long they keep query logs. Clearing local data, stopping lookups or revoking a token does not erase records a provider already holds. You can ask the provider to delete them or email the developer for help.</p>
 
       <h2>Support and website visits</h2>
-      <p>Send Feedback opens an editable draft with the app version, build number, system version, device model, and interface language. You can edit or discard it. If you email support, the developer uses your email address and the information you send to reply, troubleshoot and handle your request. GitHub Pages hosts the public support and privacy pages. GitHub logs and stores visitors’ IP addresses for security. The copy of this policy under Settings → About opens locally on your device.</p>
+      <p>Send Feedback opens an editable draft with the app version, build number, system version, device model, and interface language. You can edit or discard it. The developer receives support emails through Gmail and uses your email address and the information you send to reply, troubleshoot and handle your request.</p>
+      <p>GitHub Pages hosts the public support and privacy pages. GitHub logs and stores visitors’ IP addresses for security. Opening this policy on the purchase screen or under Settings → About reads the copy on your device without contacting the website.</p>
 
       <h2>Withdrawing consent and contacting the developer</h2>
       <p>You can revoke Photos and Local Network access in system settings. To stop automatic lookups, turn them off in each folder’s rules and cancel pending lookups under Settings → Tasks. In Settings → Metadata Sources, you can remove personal credentials or clear the catalog service URL and save. Local files, NFO metadata and local subtitles remain available.</p>
