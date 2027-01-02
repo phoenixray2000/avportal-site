@@ -83,14 +83,15 @@
       <p>请自备有权使用的影片和照片。无广告、无订阅。</p>
       <details>
         <summary>我的视频和光盘镜像能播放吗？</summary>
-        <p>支持 MP4、MKV、M2TS、空间视频、左右与上下 3D、180°、360° 和鱼眼视频。相同扩展名可能使用不同编码。杜比视界限兼容的 2D 片源，透视播放需要带兼容透明遮罩的鱼眼视频。</p>
+        <p>支持 MP4、MKV、M2TS、空间视频、左右与上下 3D、180°、360° 和鱼眼视频。相同扩展名可能使用不同编码。杜比视界支持情况取决于片源规格和 visionOS 版本。透视播放需要带兼容透明遮罩的鱼眼视频。</p>
         <p>可从本地或 SMB 打开未加密的蓝光、4K 蓝光、3D 蓝光和 DVD-Video ISO，选择标题和章节。请勿使用加密镜像。</p>
         <p>支持打开本地、SMB 和 WebDAV 上的 STRM 文件。每个文件应只包含一个可访问的 HTTP 或 HTTPS 视频地址。剧集收录后可以按季选集，每集单独记住播放进度。</p>
       </details>
       <details>
         <summary>怎样开启实时 2D 转 3D？</summary>
         <p>播放时点一下控制栏上的「3D」，再到「画面 → 屏幕」调节「立体深度」。再点一次「3D」就能回到平面画面。转换在设备上完成，不改动原片。</p>
-        <p>支持兼容的单目 SDR 视频，包括 2D 电影、普通视频、65° 和 144° 全景视频，以及单眼 VR180 和 VR360。播放 HDR、Insta360 视频原片、鱼眼、立方体或已有立体画面的视频时，不显示转换按钮。</p>
+        <p>实时 2D 转 3D 支持兼容的单目 SDR 和 HDR 视频，包括 2D 电影、普通视频、65° 和 144° 全景视频，以及单眼 VR180 和 VR360。部分 HDR 视频转为 3D 后可以保留 10 位 HDR 画面，其他 HDR 视频会以 SDR 显示。关闭「3D」即可恢复原片的播放效果。</p>
+        <p>播放 Insta360 视频原片、鱼眼视频、立方体投影视频或已有立体画面的视频时，不显示转换按钮。</p>
       </details>
       <details>
         <summary>支持哪些 Insta360 全景原片？</summary>
@@ -135,7 +136,8 @@
       <details>
         <summary>怎样连接 WebDAV、Jellyfin 或 Emby？</summary>
         <p>打开「片源 → 添加服务器」，选择对应的协议。WebDAV 请填写根地址，连接后只能读取文件。Jellyfin 和 Emby 请填写服务器地址并登录。Jellyfin 也可用 Quick Connect，在已登录的客户端确认连接码。</p>
-        <p>建议优先使用 HTTPS。通过 HTTP 连接 WebDAV 时，文件路径和内容不会加密。用局域网 IP 地址通过 HTTP Basic 登录时，账号和密码也会明文传输。请仅在可信的局域网内使用这种方式。</p>
+        <p>建议优先使用 HTTPS。通过 HTTP 访问 WebDAV 时，文件路径和内容不会加密。使用 Basic 登录时，用户名和密码也会以明文传输，可能被截获。</p>
+        <p>如果服务器只支持 HTTP，且你需要使用公网 IP 地址连接，AV Portal 会在使用 Basic 登录前请你确认风险。本机只为这条连接记住你的选择。通过公网域名使用 Basic 登录需要 HTTPS。</p>
         <p>Jellyfin 和 Emby 默认不同步进度。想在其他设备上续播，可在连接设置中开启「与服务器同步播放进度」。清除本机历史不会删除服务器上的记录。</p>
         <p>Emby 支持自定义客户端标识。如果服务器管理员有特定要求，可在「客户端标识（可选）」中分别填写 User-Agent、Client（客户端名称）和 Version（版本号）。各项均可独立设置，留空使用 AV Portal 的默认值。已添加的服务器可通过「编辑连接」修改。</p>
       </details>
@@ -172,7 +174,7 @@
       </details>
       <details>
         <summary>怎样获取 FFmpeg 源码和重链接材料？</summary>
-        <p><a href="sources/4e24ef74d81a88897f3ac0db95ab59944b8ebf73bdef0f6bc13b581cc1742a3f/FFmpeg-source.tar.gz">下载 AV Portal 1.0（920）的 FFmpeg 源码包（57.4 MiB）</a>，内含依赖源码、补丁、许可和构建说明。<a href="sources/2ba1d79f571b9652492c11ffee1e9dbb84f1f3bdceaad1798d993d4fdf6486d5/FFmpeg-source.tar.gz">旧版源码包（35 MiB）</a>仍可下载。</p>
+        <p><a href="sources/f2c7339e5f23d8a9415b0fa13e26ecabaecfaa8979999cba4da362d198e3ecff/FFmpeg-source.tar.gz">下载 AV Portal 1.0（937）的 FFmpeg 源码包（61.7 MiB）</a>，内含依赖源码、补丁、许可和构建说明。仍可下载 <a href="sources/4e24ef74d81a88897f3ac0db95ab59944b8ebf73bdef0f6bc13b581cc1742a3f/FFmpeg-source.tar.gz">1.0（920）源码包（57.4 MiB）</a>和<a href="sources/2ba1d79f571b9652492c11ffee1e9dbb84f1f3bdceaad1798d993d4fdf6486d5/FFmpeg-source.tar.gz">更早版本的源码包（35 MiB）</a>。</p>
         <p>要获取与已安装版本匹配的材料，请在「设置 → 关于」长按「第三方许可」，选择「下载播放库源码」或「申请重新链接材料」。也可把版本和构建号发至 <a href="mailto:phoenixray2000@gmail.com?subject=AV%20Portal%20LGPL">phoenixray2000@gmail.com</a>。自你收到该版本之日起至少三年内，我们会按请求免费提供相应材料。</p>
       </details>
       <h2>联系开发者</h2>
@@ -191,14 +193,15 @@
       <p>Bring your own videos and photos. Play only media you have the right to use. There are no ads or subscriptions.</p>
       <details>
         <summary>Can I play my videos and disc images?</summary>
-        <p>Watch MP4, MKV, M2TS, spatial video, side-by-side and over-under 3D, 180°, 360°, and fisheye footage. Files with the same extension can use different codecs. Dolby Vision requires compatible 2D content. Passthrough requires fisheye footage with a compatible alpha mask.</p>
+        <p>Watch MP4, MKV, M2TS, spatial video, side-by-side and over-under 3D, 180°, 360°, and fisheye footage. Files with the same extension can use different codecs. Dolby Vision support depends on the source profile and visionOS version. Passthrough requires fisheye footage with a compatible alpha mask.</p>
         <p>Open unencrypted Blu-ray, UHD Blu-ray, 3D Blu-ray, and DVD-Video ISOs locally or over SMB and choose titles and chapters. Encrypted discs are unsupported.</p>
         <p>Open STRM files from local folders, SMB or WebDAV. Each file should contain a single accessible HTTP or HTTPS video URL. Add a series to your library to browse by season and resume each episode separately.</p>
       </details>
       <details>
         <summary>How do I turn on real-time 2D to 3D conversion?</summary>
         <p>Tap 3D during playback, then go to Picture → Screen to adjust 3D Depth. Tap 3D again to return to 2D. Conversion runs on your device and leaves the original file intact.</p>
-        <p>Compatible monoscopic SDR video includes 2D movies, regular videos, 65° and 144° panoramas, VR180 and VR360. The conversion button is hidden for HDR, original Insta360 video files, fisheye, cubemap and stereoscopic footage.</p>
+        <p>Real-time 2D to 3D conversion works with compatible monoscopic SDR and HDR videos, including 2D movies, regular videos, 65° and 144° panoramas, and monoscopic VR180 and VR360 footage. Some HDR videos retain 10-bit HDR in 3D. Others appear in SDR. Turn off 3D to return to the original playback mode.</p>
+        <p>The 3D conversion button is hidden for original Insta360 video files, fisheye videos, cubemap projections, and videos that are already stereoscopic.</p>
       </details>
       <details>
         <summary>Which Insta360 originals can I open?</summary>
@@ -243,7 +246,8 @@
       <details>
         <summary>How do I connect to WebDAV, Jellyfin or Emby?</summary>
         <p>Open Sources → Add Server and choose the protocol. For WebDAV, enter the root URL. Access is read-only. For Jellyfin or Emby, enter the server address and sign in. With Jellyfin Quick Connect, confirm the code in a client where you’re already signed in.</p>
-        <p>Use HTTPS whenever possible. Over HTTP, WebDAV file paths and contents are unencrypted. If you sign in to a local IP address using Basic authentication over HTTP, your username and password also travel in plain text. Use this option only on a trusted local network.</p>
+        <p>Use HTTPS whenever possible. With WebDAV over HTTP, file paths and contents are unencrypted. Basic authentication also sends your username and password in plain text, so they could be intercepted.</p>
+        <p>If your server only supports HTTP and you connect by public IP address, AV Portal asks you to confirm the risk before signing in with Basic authentication. This device remembers your choice for that connection only. Basic authentication with a public domain name requires HTTPS.</p>
         <p>Progress sync is off by default for Jellyfin and Emby. To resume on other devices, turn on Sync playback progress with server in the connection settings. Clearing local history leaves server records intact.</p>
         <p>Emby supports custom client identification. If your server administrator requires specific values, enter the User-Agent, Client (client name), and Version under Client Identity (Optional). Each field can be configured independently. Leave any field blank to use AV Portal’s default value. For an existing server, choose Edit Connection to change these settings.</p>
       </details>
@@ -280,7 +284,7 @@
       </details>
       <details>
         <summary>How do I get the FFmpeg source and relinking materials?</summary>
-        <p><a href="sources/4e24ef74d81a88897f3ac0db95ab59944b8ebf73bdef0f6bc13b581cc1742a3f/FFmpeg-source.tar.gz">Download the FFmpeg source archive for AV Portal 1.0 (920) (57.4 MiB)</a> for dependency sources, patches, licenses and build instructions. The <a href="sources/2ba1d79f571b9652492c11ffee1e9dbb84f1f3bdceaad1798d993d4fdf6486d5/FFmpeg-source.tar.gz">earlier archive (35 MiB)</a> remains available.</p>
+        <p><a href="sources/f2c7339e5f23d8a9415b0fa13e26ecabaecfaa8979999cba4da362d198e3ecff/FFmpeg-source.tar.gz">Download the FFmpeg source archive for AV Portal 1.0, build 937 (61.7 MiB)</a>. It includes dependency sources, patches, licenses, and build instructions. The <a href="sources/4e24ef74d81a88897f3ac0db95ab59944b8ebf73bdef0f6bc13b581cc1742a3f/FFmpeg-source.tar.gz">1.0 (920) archive (57.4 MiB)</a> and the <a href="sources/2ba1d79f571b9652492c11ffee1e9dbb84f1f3bdceaad1798d993d4fdf6486d5/FFmpeg-source.tar.gz">earlier archive (35 MiB)</a> remain available.</p>
         <p>For materials matching your installed build, go to Settings → About, press and hold Third-Party Licenses, then choose Download Playback Source Code or Request Relinking Materials. You can also email your version and build number to <a href="mailto:phoenixray2000@gmail.com?subject=AV%20Portal%20LGPL">phoenixray2000@gmail.com</a>. We’ll provide the corresponding materials free of charge on request for at least three years from the date you receive that version.</p>
       </details>
       <h2>Contact the developer</h2>
